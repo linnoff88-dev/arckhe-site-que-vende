@@ -1,6 +1,6 @@
 // confere que configuraçêo errada do amostra.js aparece como texto de erro na caixa (nêo caixa vazia nem "undefined")
 const path = require('node:path');
-const { chromium } = require(path.join(__dirname, '../skill/site-que-vende/scripts/node_modules/playwright'));
+const { chromium } = require(path.join(__dirname, '../skill/arckhe-site-que-vende/scripts/node_modules/playwright'));
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage();
   await p.goto('file://' + path.join(__dirname, 'casos/amostra-erros.html')); await p.waitForTimeout(400);

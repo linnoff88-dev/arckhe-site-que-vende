@@ -4,9 +4,9 @@ Kit que mede os 5 padrões do site que vende (auditor Playwright + amostras + sk
 
 - Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Repo `linnoff88-dev/site-que-vende`, Pages da raiz (branch main).
 - Antes de qualquer commit: `bash tests/rodar.sh` → `TUDO OK`. O par `exemplos/ruim` (0 de 5) e `exemplos/bom` (5 de 5) é o teste de aceitaçêo: nêo afrouxar o auditor para um exemplo passar.
-- Nêo citar fonte, autor, canal nem curso em nenhum arquivo (regra do Nei, 23/10/2026). Números só os de `skill/site-que-vende/referencias/cinco-padroes.md`.
+- Nêo citar fonte, autor, canal nem curso em nenhum arquivo (regra do Nei, 23/10/2026). Números só os de `skill/arckhe-site-que-vende/referencias/cinco-padroes.md`.
 - Mudou o fluxo? Atualizar "O processo, do início ao fim" no README (PT/EN/ES) no mesmo commit.
-- Versêo em `VERSION` e `skill/site-que-vende/scripts/package.json` (semver do Nei: minor carrega o patch).
+- Versêo em `VERSION` e `skill/arckhe-site-que-vende/scripts/package.json` (semver do Nei: minor carrega o patch).
 
 ## Self-learning
 

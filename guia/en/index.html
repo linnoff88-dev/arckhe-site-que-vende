@@ -213,13 +213,13 @@
   <h3 style="margin:34px 0 12px;font-size:1.1rem">What’s in the repository</h3>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Component</th><th>File</th><th>What it does</th></tr>
-    <tr><td>Auditor</td><td><code>skill/site-que-vende/scripts/auditar.js</code></td><td>opens the page (URL or file), measures the 5 patterns, saves <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code>, and screenshots</td></tr>
-    <tr><td>Measurements</td><td><code>skill/site-que-vende/scripts/medir.js</code></td><td>the code that runs inside the page (color, button, layers, motion, sample)</td></tr>
-    <tr><td>Samples</td><td><code>skill/site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> and <code>&lt;amostra-quiz&gt;</code>: one file, no dependencies, configured with JSON</td></tr>
-    <tr><td>Skill</td><td><code>skill/site-que-vende/SKILL.md</code></td><td>the 5 steps for the agent: brief, measure, fix, measure again, human review</td></tr>
-    <tr><td>Brief</td><td><code>skill/site-que-vende/referencias/brief.md</code></td><td>the questions to ask before design and the ready-to-paste request</td></tr>
+    <tr><td>Auditor</td><td><code>skill/arckhe-site-que-vende/scripts/auditar.js</code></td><td>opens the page (URL or file), measures the 5 patterns, saves <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code>, and screenshots</td></tr>
+    <tr><td>Measurements</td><td><code>skill/arckhe-site-que-vende/scripts/medir.js</code></td><td>the code that runs inside the page (color, button, layers, motion, sample)</td></tr>
+    <tr><td>Samples</td><td><code>skill/arckhe-site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> and <code>&lt;amostra-quiz&gt;</code>: one file, no dependencies, configured with JSON</td></tr>
+    <tr><td>Skill</td><td><code>skill/arckhe-site-que-vende/SKILL.md</code></td><td>the 5 steps for the agent: brief, measure, fix, measure again, human review</td></tr>
+    <tr><td>Brief</td><td><code>skill/arckhe-site-que-vende/referencias/brief.md</code></td><td>the questions to ask before design and the ready-to-paste request</td></tr>
     <tr><td>Examples</td><td><code>exemplos/ruim/</code> and <code>exemplos/bom/</code></td><td>the same fictional business: one fails all 5, the other passes all 5</td></tr>
-    <tr><td>Sample keys</td><td><code>skill/site-que-vende/referencias/amostras.md</code></td><td>all quiz and calculator JSON keys, color variables, and the result event</td></tr>
+    <tr><td>Sample keys</td><td><code>skill/arckhe-site-que-vende/referencias/amostras.md</code></td><td>all quiz and calculator JSON keys, color variables, and the result event</td></tr>
     <tr><td>Tests</td><td><code>tests/rodar.sh</code></td><td>38 checks: the bad example fails for the right reason, the good one passes, the samples work, and 7 cases that have fooled the auditor before still come out right</td></tr>
   </table></div>
 </div></section>
@@ -433,15 +433,15 @@
     <h3>Download the kit and install the test browser</h3>
     <p>The auditor uses Playwright to control its own Chromium browser. You only need to install it once.</p>
 <pre>git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
-cd skill/site-que-vende/scripts && npm install && npx playwright install chromium && cd -</pre>
+cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Measure your page</h3>
     <p>Pass the website address or the path to an HTML file. The report goes in the <code>--saida</code> folder.</p>
-<pre>node skill/site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria</pre>
+<pre>node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria</pre>
     <p>With a file instead of an address:</p>
-<pre>node skill/site-que-vende/scripts/auditar.js minha-pagina/index.html --saida auditoria</pre>
+<pre>node skill/arckhe-site-que-vende/scripts/auditar.js minha-pagina/index.html --saida auditoria</pre>
     <h4 id="antes-de-rodar" style="font-family:Sora;font-size:.95rem;margin:1.2em 0 .4em">What to know before running</h4>
     <ul class="mut" style="margin:0;padding-left:1.2em">
       <li>Each audit takes 20 to 60 seconds and writes 1 to 20 MB to <code>auditoria/</code> (screenshots and report). Add <code>auditoria/</code> to the site's <code>.gitignore</code>.</li>
@@ -451,13 +451,13 @@ cd skill/site-que-vende/scripts && npm install && npx playwright install chromiu
       <li>Which is the main button? It picks the largest filled button on the first screen and says in the report which one it picked. If it picked the wrong one, mark the right one in the HTML with the <code>data-cta</code> attribute (<code>&lt;a data-cta href="..."&gt;</code>). On a site you cannot edit, run with <code>--cta "css-selector"</code>.</li>
       <li>A local page that uses files outside its folder (<code>../</code>) and is not in a git repository: pass <code>--raiz &lt;folder that contains everything&gt;</code>. The auditor warns when a file returns 404.</li>
       <li>Patterns 1 and 4 are measured on desktop (1440×900) and phone (390×844). Patterns 2, 3, and 5 on desktop only.</li>
-      <li><code>node skill/site-que-vende/scripts/auditar.js --help</code> shows all options.</li>
+      <li><code>node skill/arckhe-site-que-vende/scripts/auditar.js --help</code> shows all options.</li>
     </ul>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Read the result</h3>
-    <p>This is the actual output for this repository’s bad example (<code>node skill/site-que-vende/scripts/auditar.js exemplos/ruim/index.html --saida auditoria</code>):</p>
+    <p>This is the actual output for this repository’s bad example (<code>node skill/arckhe-site-que-vende/scripts/auditar.js exemplos/ruim/index.html --saida auditoria</code>):</p>
 <pre>site-que-vende · exemplos/ruim/index.html
 
 FALHA  1. Teste do espelho
@@ -536,12 +536,12 @@ What to fix (paste into your agent): auditoria/consertar.md</pre>
       <p>From inside the kit folder, create the shortcut in Claude Code’s skills folder:</p>
 <pre>mkdir -p ~/.claude/skills
 ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
-      <p>Claude Code reads <code>~/.claude/skills/site-que-vende/SKILL.md</code> when a session starts. Open a new session and ask: "audit my site with site-que-vende" or "why isn’t my site converting?". If it doesn’t load automatically, say: "read <code>~/.claude/skills/site-que-vende/SKILL.md</code> and follow the steps".</p>
+      <p>Claude Code reads <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> when a session starts. Open a new session and ask: "audit my site with site-que-vende" or "why isn’t my site converting?". If it doesn’t load automatically, say: "read <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> and follow the steps".</p>
       <p style="margin-top:.7em">Inside <code>SKILL.md</code>, the paths (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) are relative to the skill folder, which it calls <code>$KIT</code>. The agent works in your site's folder: it calls the auditor with <code>node $KIT/scripts/auditar.js</code> and copies <code>$KIT/amostras/amostra.js</code> into the site.</p>
     </div>
     <div class="card">
       <h3>In another agent, or without an agent</h3>
-      <p>In Codex or Cursor, open the kit folder and say: "read <code>skill/site-que-vende/SKILL.md</code> and follow the steps".</p>
+      <p>In Codex or Cursor, open the kit folder and say: "read <code>skill/arckhe-site-que-vende/SKILL.md</code> and follow the steps".</p>
       <p style="margin-top:.7em">Without an agent, follow the six steps above. The auditor and samples work on their own, and <code>relatorio.html</code> tells you what to do for each failure.</p>
       <p style="margin-top:.7em">To check the kit: <code>bash tests/rodar.sh</code> runs 38 checks and must finish with <code>TUDO OK</code>.</p>
     </div>
@@ -553,7 +553,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
 <section id="amostras"><div class="wrap">
   <span class="chip">Free samples</span>
   <h2>Ready-to-paste calculator and quiz</h2>
-  <p class="sub">Copy <code>skill/site-que-vende/amostras/amostra.js</code> to your site, paste the tag, and replace the JSON with your business numbers. Nothing is sent to any server.</p>
+  <p class="sub">Copy <code>skill/arckhe-site-que-vende/amostras/amostra.js</code> to your site, paste the tag, and replace the JSON with your business numbers. Nothing is sent to any server.</p>
 
   <div class="two">
     <div>
@@ -640,7 +640,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
         }
         </script>
       </amostra-calculadora>
-      <p class="src">Adjust the area and finish: the result changes right away. That’s what pattern 5 measures. <a href="../../skill/site-que-vende/amostras/exemplo.html">See the quiz and calculator on the sample page</a> (in Portuguese).</p>
+      <p class="src">Adjust the area and finish: the result changes right away. That’s what pattern 5 measures. <a href="../../skill/arckhe-site-que-vende/amostras/exemplo.html">See the quiz and calculator on the sample page</a> (in Portuguese).</p>
     </div>
   </div>
 
@@ -650,7 +650,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
     <tr><td><code>&lt;amostra-calculadora&gt;</code></td><td><code>titulo</code>, <code>subtitulo</code>, <code>base</code>, <code>campos</code>, <code>margem</code>, <code>arredondar</code>, <code>prefixo</code>, <code>sufixo</code>, <code>botao</code>, <code>nota</code>, <code>moeda</code>, <code>idioma</code>, <code>ate</code></td><td>result = (base + sum of fields) × multipliers, shown as a range (plus or minus the margin). A <code>"tipo": "faixa"</code> field uses <code>porUnidade</code>; with <code>"multiplica": true</code>, it acts as a multiplier. A <code>"tipo": "opcoes"</code> field uses <code>soma</code> or <code>vezes</code>.</td></tr>
     <tr><td><code>&lt;amostra-quiz&gt;</code></td><td><code>titulo</code>, <code>perguntas</code>, <code>resultados</code>, <code>prefixo</code>, <code>refazer</code>, <code>textoPergunta</code>, <code>idioma</code></td><td>each option adds <code>pontos</code> to one or more results; the result with the most points wins. Each result has <code>titulo</code>, <code>texto</code>, and <code>botao</code>.</td></tr>
   </table></div>
-  <p class="note">The JSON keys stay in Portuguese (<code>titulo</code>, <code>campos</code>, <code>rotulo</code>); the values are yours, in any language. Fixed text (the quiz counter, the separator between the two range values, "Estimate", "Start over") appears in Portuguese, English, or Spanish depending on the JSON <code>idioma</code> or the page's <code>lang</code>, and each can be changed in the JSON. Both tags fire the <code>amostra-resultado</code> event when the result changes, so you can measure usage without collecting personal data. Invalid or incomplete JSON appears as text in place of the sample (for example, <code>amostra-quiz: falta a lista "perguntas"</code>). All keys, including <code>multiplica</code>, <code>margem</code>, <code>moeda</code>, and <code>idioma</code>, the CSS variables, and the event are documented in <a href="https://github.com/linnoff88-dev/site-que-vende/blob/main/skill/site-que-vende/referencias/amostras.md" target="_blank" rel="noopener"><code>referencias/amostras.md</code></a> (in Portuguese).</p>
+  <p class="note">The JSON keys stay in Portuguese (<code>titulo</code>, <code>campos</code>, <code>rotulo</code>); the values are yours, in any language. Fixed text (the quiz counter, the separator between the two range values, "Estimate", "Start over") appears in Portuguese, English, or Spanish depending on the JSON <code>idioma</code> or the page's <code>lang</code>, and each can be changed in the JSON. Both tags fire the <code>amostra-resultado</code> event when the result changes, so you can measure usage without collecting personal data. Invalid or incomplete JSON appears as text in place of the sample (for example, <code>amostra-quiz: falta a lista "perguntas"</code>). All keys, including <code>multiplica</code>, <code>margem</code>, <code>moeda</code>, and <code>idioma</code>, the CSS variables, and the event are documented in <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende/blob/main/skill/arckhe-site-que-vende/referencias/amostras.md" target="_blank" rel="noopener"><code>referencias/amostras.md</code></a> (in Portuguese).</p>
 </div></section>
 
 <section id="brief"><div class="wrap">
@@ -685,13 +685,13 @@ Who it is for: &lt;1&gt;
 What the person gains: &lt;2&gt;
 Main action (one button, marked with data-cta): &lt;3&gt;
 Word they use: &lt;4&gt;
-Free sample (answers "&lt;5&gt;"): copy the amostra.js file from the site-que-vende kit (skill/site-que-vende/amostras/) to this site and use &lt;amostra-calculadora&gt; or &lt;amostra-quiz&gt;; these are the numbers: &lt;...&gt;
+Free sample (answers "&lt;5&gt;"): copy the amostra.js file from the site-que-vende kit (skill/arckhe-site-que-vende/amostras/) to this site and use &lt;amostra-calculadora&gt; or &lt;amostra-quiz&gt;; these are the numbers: &lt;...&gt;
 Colors: background &lt;hex&gt;, structure &lt;hex&gt;, accent &lt;hex&gt; (accent only on buttons and links).
 First screen: headline, one supporting line, and the button, ready without animation, with a real photo in the background.
 One element crosses the edge of the first section. Shadow only on the button and the main card.
 At most one thing moves per screen, and nothing moves with prefers-reduced-motion: reduce.
 Do not invent a testimonial, number, or customer.
-Then run the kit's auditor: node &lt;kit-folder&gt;/skill/site-que-vende/scripts/auditar.js index.html  and fix until you get 5 de 5.</pre>
+Then run the kit's auditor: node &lt;kit-folder&gt;/skill/arckhe-site-que-vende/scripts/auditar.js index.html  and fix until you get 5 de 5.</pre>
   <p class="src"><code>data-cta</code> is an attribute you add to the main button's HTML (<code>&lt;a data-cta href="..."&gt;</code>) to tell the auditor which one it is. Without the marker, the auditor picks the largest filled button on the first screen and says in the report which one it picked. <code>&lt;kit-folder&gt;</code> is where you cloned site-que-vende.</p>
 </div></section>
 
@@ -712,7 +712,7 @@ Then run the kit's auditor: node &lt;kit-folder&gt;/skill/site-que-vende/scripts
     <tr><th>#</th><th>Step</th><th>What happens</th><th>Who does it</th></tr>
     <tr><td>1</td><td>Brief</td><td>answer the brief questions: who it’s for, what they gain, what they do now, three colors, sample question</td><td>👤 you, with 🧠 AI</td></tr>
     <tr><td>2</td><td>Page</td><td>AI generates the page using the completed brief (or your site is already live)</td><td>🧠 AI</td></tr>
-    <tr><td>3</td><td>Measure</td><td><code>node skill/site-que-vende/scripts/auditar.js &lt;url or file&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
+    <tr><td>3</td><td>Measure</td><td><code>node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url or file&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
     <tr><td>4</td><td>Fix</td><td>paste <code>auditoria/consertar.md</code> into the agent; it fixes only what failed, in order from 1 to 5</td><td>🧠 AI</td></tr>
     <tr><td>5</td><td>Sample</td><td>if pattern 5 failed: copy <code>amostras/amostra.js</code> and set up the quiz or calculator with your business numbers</td><td>👤 you, with 🧠 AI</td></tr>
     <tr><td>6</td><td>Measure again</td><td>repeat 3 and 4 until <code>5 de 5</code> (up to 3 rounds; after that, the decision is yours)</td><td>⚙️ script</td></tr>
@@ -747,7 +747,7 @@ Then run the kit's auditor: node &lt;kit-folder&gt;/skill/site-que-vende/scripts
   </div>
 </footer>
 
-<script src="../../skill/site-que-vende/amostras/amostra.js"></script>
+<script src="../../skill/arckhe-site-que-vende/amostras/amostra.js"></script>
 <script>
   (function(){
     var KEY='site-que-vende-theme';

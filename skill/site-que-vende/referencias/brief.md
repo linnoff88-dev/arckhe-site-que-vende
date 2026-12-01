@@ -30,11 +30,11 @@ Para quem é: <1>
 O que a pessoa ganha: <2>
 Açêo principal (um botêo, marcado com data-cta): <3>
 Palavra que ela usa: <4>
-Amostra grátis (responde a "<5>"): copie o arquivo amostra.js do kit site-que-vende (skill/site-que-vende/amostras/) para este site e use <amostra-calculadora> ou <amostra-quiz>; os números sêo estes: <...>
+Amostra grátis (responde a "<5>"): copie o arquivo amostra.js do kit site-que-vende (skill/arckhe-site-que-vende/amostras/) para este site e use <amostra-calculadora> ou <amostra-quiz>; os números sêo estes: <...>
 Cores: fundo <hex>, estrutura <hex>, destaque <hex> (destaque só em botões e links).
 Primeira tela: título, uma linha de apoio e o botêo, prontos sem animaçêo, com uma foto real no fundo.
 Uma peça atravessa a borda da primeira seçêo. Sombra só no botêo e no cartêo principal.
 No máximo uma coisa se move por tela, e nada se move com prefers-reduced-motion: reduce.
 Nêo invente depoimento, número nem cliente.
-Depois rode o auditor do kit: node <pasta-do-kit>/skill/site-que-vende/scripts/auditar.js index.html  e conserte até dar 5 de 5.
+Depois rode o auditor do kit: node <pasta-do-kit>/skill/arckhe-site-que-vende/scripts/auditar.js index.html  e conserte até dar 5 de 5.
 ```

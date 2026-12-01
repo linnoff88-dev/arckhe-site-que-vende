@@ -11,7 +11,7 @@ site-que-vende is a kit that measures the five patterns in a browser that distin
 [Complete guide](https://linnoff88-dev.github.io/arckhe-/guia/en/) ·
 [Bad example](https://linnoff88-dev.github.io/arckhe-/exemplos/ruim/) (0 of 5) ·
 [Good example](https://linnoff88-dev.github.io/arckhe-/exemplos/bom/) (5 of 5) ·
-[Samples](https://linnoff88-dev.github.io/arckhe-/skill/site-que-vende/amostras/exemplo.html)
+[Samples](https://linnoff88-dev.github.io/arckhe-/skill/arckhe-site-que-vende/amostras/exemplo.html)
 
 ## The 5 patterns
 
@@ -23,16 +23,16 @@ site-que-vende is a kit that measures the five patterns in a browser that distin
 | 4 | Motion with a purpose | Text is ready immediately, one thing moves per screen, and motion can be turned off | headline at 0.4 s, things moving per screen, “reduce motion” |
 | 5 | Free sample | Visitors try the result before sharing their contact information | whether a tool exists, whether it responds immediately, whether it is short |
 
-Test details and numbers: [`cinco-padroes.md`](skill/site-que-vende/referencias/cinco-padroes.md).
+Test details and numbers: [`cinco-padroes.md`](skill/arckhe-site-que-vende/referencias/cinco-padroes.md).
 
 ## Get started in 2 minutes
 
 ```bash
 git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
-cd skill/site-que-vende/scripts && npm install && npx playwright install chromium && cd -
+cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -
 
-node skill/site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
-# ou um arquivo:  node skill/site-que-vende/scripts/auditar.js minha-pagina/index.html
+node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
+# ou um arquivo:  node skill/arckhe-site-que-vende/scripts/auditar.js minha-pagina/index.html
 ```
 
 Output (the bad example in this repository):
@@ -61,20 +61,20 @@ What to know before running:
 - **Which is the main button?** It picks the largest filled button on the first screen and says which one it picked in the report. If it picked the wrong one, mark the right one in the HTML with the `data-cta` attribute (`<a data-cta href="...">`), or, on a site you cannot edit, run with `--cta "css-selector"`.
 - A local page that uses files outside its folder (`../`) and is not in a git repository: pass `--raiz <folder that contains everything>`. The auditor warns when a file returns 404.
 - Patterns 1 and 4 are measured on desktop (1440×900) and phone (390×844); patterns 2, 3, and 5 on desktop.
-- `node skill/site-que-vende/scripts/auditar.js --help` shows all options.
+- `node skill/arckhe-site-que-vende/scripts/auditar.js --help` shows all options.
 
 ## What’s included
 
 | Item | File | What it does |
 |---|---|---|
-| Auditor | `skill/site-que-vende/scripts/auditar.js` | opens the page (URL or file), measures the 5 patterns, saves `relatorio.html`, `relatorio.json`, `consertar.md`, and screenshots |
-| Measurements | `skill/site-que-vende/scripts/medir.js` | code that runs inside the page (color, button, layers, motion, sample) |
-| Samples | `skill/site-que-vende/amostras/amostra.js` | `<amostra-calculadora>` and `<amostra-quiz>`: one file, no dependencies, configured with JSON |
-| Sample template | `skill/site-que-vende/amostras/exemplo.html` | working quiz and calculator to copy |
-| Skill | `skill/site-que-vende/SKILL.md` | the 5 steps for the agent: brief → measure → fix → measure → human review |
-| Brief | `skill/site-que-vende/referencias/brief.md` | questions to answer before design and a ready-to-paste prompt |
-| Sample keys | `skill/site-que-vende/referencias/amostras.md` | all quiz and calculator JSON keys, color variables, and the result event |
-| The 5 patterns | `skill/site-que-vende/referencias/cinco-padroes.md` | the idea, test numbers, and what is measured |
+| Auditor | `skill/arckhe-site-que-vende/scripts/auditar.js` | opens the page (URL or file), measures the 5 patterns, saves `relatorio.html`, `relatorio.json`, `consertar.md`, and screenshots |
+| Measurements | `skill/arckhe-site-que-vende/scripts/medir.js` | code that runs inside the page (color, button, layers, motion, sample) |
+| Samples | `skill/arckhe-site-que-vende/amostras/amostra.js` | `<amostra-calculadora>` and `<amostra-quiz>`: one file, no dependencies, configured with JSON |
+| Sample template | `skill/arckhe-site-que-vende/amostras/exemplo.html` | working quiz and calculator to copy |
+| Skill | `skill/arckhe-site-que-vende/SKILL.md` | the 5 steps for the agent: brief → measure → fix → measure → human review |
+| Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | questions to answer before design and a ready-to-paste prompt |
+| Sample keys | `skill/arckhe-site-que-vende/referencias/amostras.md` | all quiz and calculator JSON keys, color variables, and the result event |
+| The 5 patterns | `skill/arckhe-site-que-vende/referencias/cinco-padroes.md` | the idea, test numbers, and what is measured |
 | Examples | `exemplos/ruim/` and `exemplos/bom/` | the same fictional business: one fails all 5, the other passes all 5 |
 | Tests | `tests/rodar.sh` | 38 checks: the bad example fails for the right reason, the good one passes, the samples work, and 7 cases that have fooled the auditor before |
 
@@ -86,7 +86,7 @@ What to know before running:
 |---|---|---|---|
 | 1 | Brief | answer the questions in `referencias/brief.md` (who it is for, what they get, what to do now, three colors, sample question) | 👤 + 🧠 |
 | 2 | Page | AI generates the page using the brief’s “ready-to-paste prompt” (or your site is already live) | 🧠 |
-| 3 | Measure | `node skill/site-que-vende/scripts/auditar.js <url ou arquivo> --saida auditoria` | ⚙️ |
+| 3 | Measure | `node skill/arckhe-site-que-vende/scripts/auditar.js <url ou arquivo> --saida auditoria` | ⚙️ |
 | 4 | Fix | paste `auditoria/consertar.md` into the agent; it fixes only what failed, in order 1 → 5 | 🧠 |
 | 5 | Sample | if pattern 5 failed: copy `amostras/amostra.js` and configure the quiz or calculator with your business’s numbers | 👤 + 🧠 |
 | 6 | Measure again | repeat steps 3 and 4 until `5 de 5` (up to 3 rounds; after that, decide with the person) | ⚙️ |
@@ -101,7 +101,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende
 ```
 
 Then just ask: “audit my site with site-que-vende” or “why doesn’t my site convert?”
-In another agent (Codex, Cursor), say: “read `skill/site-que-vende/SKILL.md` and follow the steps.”
+In another agent (Codex, Cursor), say: “read `skill/arckhe-site-que-vende/SKILL.md` and follow the steps.”
 The auditor and samples also work on their own, without an agent.
 
 ## Use a sample on your site
@@ -122,7 +122,7 @@ The auditor and samples also work on their own, without an agent.
 ```
 
 The button color comes from your page: `:root { --amostra-destaque: #c2410c; }`. Nothing is sent to any server.
-All keys (including `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](skill/site-que-vende/referencias/amostras.md).
+All keys (including `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](skill/arckhe-site-que-vende/referencias/amostras.md).
 
 ## Limits (read before relying on it)
 

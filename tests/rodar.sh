@@ -4,7 +4,7 @@
 # Uso: bash tests/rodar.sh
 set -u
 cd "$(dirname "$0")/.."
-A="node skill/site-que-vende/scripts/auditar.js"; T=$(mktemp -d); falhas=0
+A="node skill/arckhe-site-que-vende/scripts/auditar.js"; T=$(mktemp -d); falhas=0
 ok(){ echo "  ok   $1"; }; ruim(){ echo "  ERRO $1"; falhas=$((falhas+1)); }
 tem(){ grep -q "$2" "$1" && ok "$3" || ruim "$3"; }
 
@@ -30,7 +30,7 @@ $A exemplos/bom/index.html --saida "$T/bom" > "$T/bom.txt" 2>&1; rc=$?
 tem "$T/bom.txt" "5 de 5" "5 de 5 padrões"
 
 echo "3) amostras (quiz e calculadora)"
-$A skill/site-que-vende/amostras/exemplo.html --saida "$T/am" --json > "$T/am.json" 2>/dev/null
+$A skill/arckhe-site-que-vende/amostras/exemplo.html --saida "$T/am" --json > "$T/am.json" 2>/dev/null
 node -e '
 const r=JSON.parse(require("fs").readFileSync(process.argv[1]));const a=r.padroes[4];
 if(!a.passa){console.log("  ERRO amostra nêo passou: "+a.falhas.join("; "));process.exit(1)}

@@ -11,7 +11,7 @@ Esta skill nêo confia no olho: ela **mede** os cinco padrões no navegador e s�
 Explicaçêo de cada padrêo, com os números dos testes: `referencias/cinco-padroes.md`.
 
 **Caminhos.** Os caminhos deste arquivo (`scripts/`, `amostras/`, `referencias/`) sêo relativos à pasta desta skill
-(`~/.claude/skills/site-que-vende/` quando instalada, ou `skill/site-que-vende/` dentro do repositório do kit). Você
+(`~/.claude/skills/arckhe-site-que-vende/` quando instalada, ou `skill/arckhe-site-que-vende/` dentro do repositório do kit). Você
 trabalha na pasta do site do cliente: chame o auditor pelo caminho completo e **copie** `amostras/amostra.js` para
 dentro do site. Abaixo, `$KIT` é essa pasta.
 

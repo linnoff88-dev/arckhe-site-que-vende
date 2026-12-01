@@ -213,13 +213,13 @@
   <h3 style="margin:34px 0 12px;font-size:1.1rem">O que vem no repositório</h3>
   <div class="tblwrap"><table class="tbl">
     <tr><th>Peça</th><th>Arquivo</th><th>Faz</th></tr>
-    <tr><td>Auditor</td><td><code>skill/site-que-vende/scripts/auditar.js</code></td><td>abre a página (URL ou arquivo), mede os 5 padrões, grava <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code> e as fotos</td></tr>
-    <tr><td>Medições</td><td><code>skill/site-que-vende/scripts/medir.js</code></td><td>o código que roda dentro da página (cor, botêo, camadas, movimento, amostra)</td></tr>
-    <tr><td>Amostras</td><td><code>skill/site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> e <code>&lt;amostra-quiz&gt;</code>: um arquivo, sem dependência, configurados por JSON</td></tr>
-    <tr><td>Skill</td><td><code>skill/site-que-vende/SKILL.md</code></td><td>os 5 passos para o agente: brief, medir, consertar, medir de novo, revisêo humana</td></tr>
-    <tr><td>Brief</td><td><code>skill/site-que-vende/referencias/brief.md</code></td><td>as perguntas antes do design e o pedido pronto para colar</td></tr>
+    <tr><td>Auditor</td><td><code>skill/arckhe-site-que-vende/scripts/auditar.js</code></td><td>abre a página (URL ou arquivo), mede os 5 padrões, grava <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code> e as fotos</td></tr>
+    <tr><td>Medições</td><td><code>skill/arckhe-site-que-vende/scripts/medir.js</code></td><td>o código que roda dentro da página (cor, botêo, camadas, movimento, amostra)</td></tr>
+    <tr><td>Amostras</td><td><code>skill/arckhe-site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> e <code>&lt;amostra-quiz&gt;</code>: um arquivo, sem dependência, configurados por JSON</td></tr>
+    <tr><td>Skill</td><td><code>skill/arckhe-site-que-vende/SKILL.md</code></td><td>os 5 passos para o agente: brief, medir, consertar, medir de novo, revisêo humana</td></tr>
+    <tr><td>Brief</td><td><code>skill/arckhe-site-que-vende/referencias/brief.md</code></td><td>as perguntas antes do design e o pedido pronto para colar</td></tr>
     <tr><td>Exemplos</td><td><code>exemplos/ruim/</code> e <code>exemplos/bom/</code></td><td>o mesmo negócio fictício: um falha nos 5, o outro passa nos 5</td></tr>
-    <tr><td>Chaves das amostras</td><td><code>skill/site-que-vende/referencias/amostras.md</code></td><td>todas as chaves do JSON do quiz e da calculadora, as variáveis de cor e o evento de resultado</td></tr>
+    <tr><td>Chaves das amostras</td><td><code>skill/arckhe-site-que-vende/referencias/amostras.md</code></td><td>todas as chaves do JSON do quiz e da calculadora, as variáveis de cor e o evento de resultado</td></tr>
     <tr><td>Testes</td><td><code>tests/rodar.sh</code></td><td>38 verificações: o exemplo ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor continuam certos</td></tr>
   </table></div>
 </div></section>
@@ -433,15 +433,15 @@
     <h3>Baixe o kit e instale o navegador de teste</h3>
     <p>O auditor usa o Playwright, que controla um Chromium próprio. A instalaçêo é feita uma vez.</p>
 <pre>git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
-cd skill/site-que-vende/scripts && npm install && npx playwright install chromium && cd -</pre>
+cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -</pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Meça a sua página</h3>
     <p>Passe o endereço do site ou o caminho de um arquivo HTML. A pasta de <code>--saida</code> recebe o relatório.</p>
-<pre>node skill/site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria</pre>
+<pre>node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria</pre>
     <p>Com um arquivo no lugar do endereço:</p>
-<pre>node skill/site-que-vende/scripts/auditar.js minha-pagina/index.html --saida auditoria</pre>
+<pre>node skill/arckhe-site-que-vende/scripts/auditar.js minha-pagina/index.html --saida auditoria</pre>
     <h4 id="antes-de-rodar" style="font-family:Sora;font-size:.95rem;margin:1.2em 0 .4em">O que saber antes de rodar</h4>
     <ul class="mut" style="margin:0;padding-left:1.2em">
       <li>Cada auditoria leva de 20 a 60 segundos e grava de 1 a 20 MB em <code>auditoria/</code> (fotos e relatório). Ponha <code>auditoria/</code> no <code>.gitignore</code> do site.</li>
@@ -451,13 +451,13 @@ cd skill/site-que-vende/scripts && npm install && npx playwright install chromiu
       <li>Qual é o botêo principal? Ele escolhe o maior botêo cheio da primeira tela e diz no relatório qual escolheu. Se escolheu errado, marque o certo no HTML com o atributo <code>data-cta</code> (<code>&lt;a data-cta href="..."&gt;</code>). Em site que você nêo pode editar, rode com <code>--cta "seletor-css"</code>.</li>
       <li>Página local que usa arquivos fora da pasta dela (<code>../</code>) e nêo está num repositório git: passe <code>--raiz &lt;pasta que contém tudo&gt;</code>. O auditor avisa quando algum arquivo deu 404.</li>
       <li>Os padrões 1 e 4 sêo medidos no computador (1440×900) e no celular (390×844). Os padrões 2, 3 e 5, só no computador.</li>
-      <li><code>node skill/site-que-vende/scripts/auditar.js --help</code> mostra todas as opções.</li>
+      <li><code>node skill/arckhe-site-que-vende/scripts/auditar.js --help</code> mostra todas as opções.</li>
     </ul>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Leia o resultado</h3>
-    <p>Esta é a saída real do exemplo ruim deste repositório (<code>node skill/site-que-vende/scripts/auditar.js exemplos/ruim/index.html --saida auditoria</code>):</p>
+    <p>Esta é a saída real do exemplo ruim deste repositório (<code>node skill/arckhe-site-que-vende/scripts/auditar.js exemplos/ruim/index.html --saida auditoria</code>):</p>
 <pre>site-que-vende · exemplos/ruim/index.html
 
 FALHA  1. Teste do espelho
@@ -513,12 +513,12 @@ O que consertar (cole no seu agente): auditoria/consertar.md</pre>
       <p>Dentro da pasta do kit, crie o atalho na pasta de skills do Claude Code:</p>
 <pre>mkdir -p ~/.claude/skills
 ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
-      <p>O Claude Code lê <code>~/.claude/skills/site-que-vende/SKILL.md</code> quando uma sessêo começa. Abra uma sessêo nova e peça: "audita meu site com o site-que-vende" ou "por que meu site nêo converte?". Se ele nêo carregar sozinho, diga: "leia <code>~/.claude/skills/site-que-vende/SKILL.md</code> e siga os passos".</p>
+      <p>O Claude Code lê <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> quando uma sessêo começa. Abra uma sessêo nova e peça: "audita meu site com o site-que-vende" ou "por que meu site nêo converte?". Se ele nêo carregar sozinho, diga: "leia <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> e siga os passos".</p>
       <p style="margin-top:.7em">Dentro do <code>SKILL.md</code>, os caminhos (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) sêo relativos à pasta da skill, que ele chama de <code>$KIT</code>. O agente trabalha na pasta do seu site: chama o auditor por <code>node $KIT/scripts/auditar.js</code> e copia <code>$KIT/amostras/amostra.js</code> para dentro do site.</p>
     </div>
     <div class="card">
       <h3>Em outro agente, ou sem agente</h3>
-      <p>No Codex ou no Cursor, abra a pasta do kit e diga: "leia <code>skill/site-que-vende/SKILL.md</code> e siga os passos".</p>
+      <p>No Codex ou no Cursor, abra a pasta do kit e diga: "leia <code>skill/arckhe-site-que-vende/SKILL.md</code> e siga os passos".</p>
       <p style="margin-top:.7em">Sem agente nenhum, o caminho manual é o dos seis passos acima: o auditor e as amostras funcionam sozinhos, e o <code>relatorio.html</code> diz o que fazer em cada falha.</p>
       <p style="margin-top:.7em">Para conferir o kit: <code>bash tests/rodar.sh</code> faz 38 verificações e tem de terminar em <code>TUDO OK</code>.</p>
     </div>
@@ -530,7 +530,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
 <section id="amostras"><div class="wrap">
   <span class="chip">Amostras grátis</span>
   <h2>Calculadora e quiz prontos para colar</h2>
-  <p class="sub">Copie <code>skill/site-que-vende/amostras/amostra.js</code> para o seu site, cole a tag e troque o JSON pelos números do seu negócio. Nada é enviado a servidor nenhum.</p>
+  <p class="sub">Copie <code>skill/arckhe-site-que-vende/amostras/amostra.js</code> para o seu site, cole a tag e troque o JSON pelos números do seu negócio. Nada é enviado a servidor nenhum.</p>
 
   <div class="two">
     <div>
@@ -573,7 +573,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
         }
         </script>
       </amostra-calculadora>
-      <p class="src">Mexa na área e no acabamento: o resultado muda na hora. É isso que o padrêo 5 mede. <a href="../skill/site-que-vende/amostras/exemplo.html">Ver o quiz e a calculadora na página de modelo</a>.</p>
+      <p class="src">Mexa na área e no acabamento: o resultado muda na hora. É isso que o padrêo 5 mede. <a href="../skill/arckhe-site-que-vende/amostras/exemplo.html">Ver o quiz e a calculadora na página de modelo</a>.</p>
     </div>
   </div>
 
@@ -583,7 +583,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
     <tr><td><code>&lt;amostra-calculadora&gt;</code></td><td><code>titulo</code>, <code>subtitulo</code>, <code>base</code>, <code>campos</code>, <code>margem</code>, <code>arredondar</code>, <code>prefixo</code>, <code>sufixo</code>, <code>botao</code>, <code>nota</code>, <code>moeda</code>, <code>idioma</code>, <code>ate</code></td><td>resultado = (base + soma dos campos) × multiplicadores, mostrado como faixa (mais ou menos a margem). Campo <code>"tipo": "faixa"</code> usa <code>porUnidade</code>; com <code>"multiplica": true</code> entra como multiplicador. Campo <code>"tipo": "opcoes"</code> usa <code>soma</code> ou <code>vezes</code>.</td></tr>
     <tr><td><code>&lt;amostra-quiz&gt;</code></td><td><code>titulo</code>, <code>perguntas</code>, <code>resultados</code>, <code>prefixo</code>, <code>refazer</code>, <code>textoPergunta</code>, <code>idioma</code></td><td>cada opçêo soma <code>pontos</code> em um ou mais resultados; ganha o que tiver mais pontos. Cada resultado tem <code>titulo</code>, <code>texto</code> e <code>botao</code>.</td></tr>
   </table></div>
-  <p class="note">As chaves do JSON ficam em português (<code>titulo</code>, <code>campos</code>, <code>rotulo</code>); os valores sêo seus, em qualquer idioma. Os textos fixos (o contador do quiz, o separador entre os dois valores da faixa, "Estimativa", "Responder de novo") saem em português, inglês ou espanhol conforme o <code>idioma</code> do JSON ou o <code>lang</code> da página, e cada um pode ser trocado no JSON. As duas tags disparam o evento <code>amostra-resultado</code> quando o resultado muda: serve para medir uso sem coletar dado pessoal. JSON inválido ou incompleto aparece escrito no lugar da amostra (por exemplo, <code>amostra-quiz: falta a lista "perguntas"</code>). Todas as chaves, inclusive <code>multiplica</code>, <code>margem</code>, <code>moeda</code> e <code>idioma</code>, as variáveis CSS e o evento estêo em <a href="https://github.com/linnoff88-dev/site-que-vende/blob/main/skill/site-que-vende/referencias/amostras.md" target="_blank" rel="noopener"><code>referencias/amostras.md</code></a>.</p>
+  <p class="note">As chaves do JSON ficam em português (<code>titulo</code>, <code>campos</code>, <code>rotulo</code>); os valores sêo seus, em qualquer idioma. Os textos fixos (o contador do quiz, o separador entre os dois valores da faixa, "Estimativa", "Responder de novo") saem em português, inglês ou espanhol conforme o <code>idioma</code> do JSON ou o <code>lang</code> da página, e cada um pode ser trocado no JSON. As duas tags disparam o evento <code>amostra-resultado</code> quando o resultado muda: serve para medir uso sem coletar dado pessoal. JSON inválido ou incompleto aparece escrito no lugar da amostra (por exemplo, <code>amostra-quiz: falta a lista "perguntas"</code>). Todas as chaves, inclusive <code>multiplica</code>, <code>margem</code>, <code>moeda</code> e <code>idioma</code>, as variáveis CSS e o evento estêo em <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende/blob/main/skill/arckhe-site-que-vende/referencias/amostras.md" target="_blank" rel="noopener"><code>referencias/amostras.md</code></a>.</p>
 </div></section>
 
 <section id="brief"><div class="wrap">
@@ -618,13 +618,13 @@ Para quem é: &lt;1&gt;
 O que a pessoa ganha: &lt;2&gt;
 Açêo principal (um botêo, marcado com data-cta): &lt;3&gt;
 Palavra que ela usa: &lt;4&gt;
-Amostra grátis (responde a "&lt;5&gt;"): copie o arquivo amostra.js do kit site-que-vende (skill/site-que-vende/amostras/) para este site e use &lt;amostra-calculadora&gt; ou &lt;amostra-quiz&gt;; os números sêo estes: &lt;...&gt;
+Amostra grátis (responde a "&lt;5&gt;"): copie o arquivo amostra.js do kit site-que-vende (skill/arckhe-site-que-vende/amostras/) para este site e use &lt;amostra-calculadora&gt; ou &lt;amostra-quiz&gt;; os números sêo estes: &lt;...&gt;
 Cores: fundo &lt;hex&gt;, estrutura &lt;hex&gt;, destaque &lt;hex&gt; (destaque só em botões e links).
 Primeira tela: título, uma linha de apoio e o botêo, prontos sem animaçêo, com uma foto real no fundo.
 Uma peça atravessa a borda da primeira seçêo. Sombra só no botêo e no cartêo principal.
 No máximo uma coisa se move por tela, e nada se move com prefers-reduced-motion: reduce.
 Nêo invente depoimento, número nem cliente.
-Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/site-que-vende/scripts/auditar.js index.html  e conserte até dar 5 de 5.</pre>
+Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/arckhe-site-que-vende/scripts/auditar.js index.html  e conserte até dar 5 de 5.</pre>
   <p class="src"><code>data-cta</code> é um atributo que você põe no HTML do botêo principal (<code>&lt;a data-cta href="..."&gt;</code>) para dizer ao auditor qual é ele. Sem a marca, o auditor escolhe o maior botêo cheio da primeira tela e diz no relatório qual escolheu. <code>&lt;pasta-do-kit&gt;</code> é onde você clonou o site-que-vende.</p>
 </div></section>
 
@@ -645,7 +645,7 @@ Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/site-que-vende/scr
     <tr><th>#</th><th>Passo</th><th>O que acontece</th><th>Quem faz</th></tr>
     <tr><td>1</td><td>Brief</td><td>responder às perguntas do brief: para quem, o que ganha, o que faz agora, três cores, pergunta da amostra</td><td>👤 você, com a 🧠 IA</td></tr>
     <tr><td>2</td><td>Página</td><td>a IA gera a página com o pedido pronto do brief (ou você já tem o site no ar)</td><td>🧠 IA</td></tr>
-    <tr><td>3</td><td>Medir</td><td><code>node skill/site-que-vende/scripts/auditar.js &lt;url ou arquivo&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
+    <tr><td>3</td><td>Medir</td><td><code>node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url ou arquivo&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
     <tr><td>4</td><td>Consertar</td><td>colar <code>auditoria/consertar.md</code> no agente; ele conserta só o que falhou, na ordem 1 a 5</td><td>🧠 IA</td></tr>
     <tr><td>5</td><td>Amostra</td><td>se o padrêo 5 falhou: copiar <code>amostras/amostra.js</code> e configurar o quiz ou a calculadora com os números do negócio</td><td>👤 você, com a 🧠 IA</td></tr>
     <tr><td>6</td><td>Medir de novo</td><td>repetir 3 e 4 até <code>5 de 5</code> (no máximo 3 voltas; depois disso, a decisêo é sua)</td><td>⚙️ script</td></tr>
@@ -680,7 +680,7 @@ Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/site-que-vende/scr
   </div>
 </footer>
 
-<script src="../skill/site-que-vende/amostras/amostra.js"></script>
+<script src="../skill/arckhe-site-que-vende/amostras/amostra.js"></script>
 <script>
   (function(){
     var KEY='site-que-vende-theme';
