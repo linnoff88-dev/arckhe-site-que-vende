@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>site-que-vende: os 5 padrões medidos na sua página</title>
@@ -13,22 +14,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#7ce0c6; --bad:#f0918a;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#6c67bd; --bad:#f0918a;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#0e6b55; --bad:#a83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1180px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -90,7 +91,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card,.pad>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .tbl{width:100%;border-collapse:collapse;font-size:.92rem}
@@ -99,21 +100,21 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   .note{border-left:3px solid var(--amb);background:var(--bg2);padding:14px 16px;border-radius:0 12px 12px 0;color:var(--txt);font-size:.95rem;margin-top:22px}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note a,.src a{text-decoration:underline}
-  body.light a{color:#854d0e}
-  body.light .btn{color:#1a1206}
+  body.light a{color:#6C67BD}
+  body.light .btn{color:#0a0a14}
   body.light nav .ARCKHÉ{color:var(--sky)} body.light nav .pro{color:var(--pro)}
-  body.light .lang a{color:var(--mut)} body.light .lang a.on{color:#854d0e}
+  body.light .lang a{color:var(--mut)} body.light .lang a.on{color:#6C67BD}
   body.light nav .links a.sec{color:var(--mut)}
-  body.light .note a, body.light .src a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light .note a, body.light .src a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   .src{font-size:.88rem;color:var(--mut);margin-top:12px}
   .bad{color:var(--bad);font-family:Sora;font-weight:600}
   .ok{color:var(--ok);font-family:Sora;font-weight:600}
   .pad{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 34px}
   .pad .head{grid-column:1/-1;display:flex;gap:14px;align-items:center;margin-bottom:6px}
   .pad .head .n{flex:0 0 46px;width:46px;height:46px;border-radius:12px;background:rgba(250,204,21,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
-  body.light .pad .head .n{background:#FEF9C3;color:#1a1a22}
+  body.light .pad .head .n{background:#6C67BD;color:#1a1a22}
   .pad .head h3{font-size:1.25rem}
   .pad .head p{margin:.2em 0 0;color:var(--mut);font-size:.95rem}
   .pad h4{font-family:Sora;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 0 6px}
@@ -130,7 +131,7 @@
   .bars div{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--mut);margin:6px 0}
   .bars i{display:block;height:16px;border-radius:4px;background:var(--mut);opacity:.55}
   .bars i.on{background:var(--amb);opacity:1}
-  body.light .bars i.on{background:#FACC15}
+  body.light .bars i.on{background:#6C67BD}
   .bars b{font-family:Sora;color:var(--txt);white-space:nowrap}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
   @media(max-width:680px){.ex{grid-template-columns:1fr}}
@@ -138,7 +139,7 @@
   figure.shot img{width:100%;height:auto;display:block}
   figure.shot figcaption{padding:12px 14px;font-size:.9rem;color:var(--mut)}
   figure.shot figcaption strong{color:var(--txt)}
-  .demo{--amostra-fundo:var(--card);--amostra-texto:var(--txt);--amostra-borda:var(--line);--amostra-destaque:#FACC15;--amostra-destaque-texto:#1a1206;--amostra-raio:14px}
+  .demo{--amostra-fundo:var(--card);--amostra-texto:var(--txt);--amostra-borda:var(--line);--amostra-destaque:#6C67BD;--amostra-destaque-texto:#0a0a14;--amostra-raio:14px}
   .two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:26px;align-items:start}
   @media(max-width:900px){.two{grid-template-columns:1fr}}
   ol.q{margin:.4em 0 0;padding-left:1.3em} ol.q li{margin:.45em 0}
@@ -153,9 +154,9 @@
   <a class="brand" href="#top"><span class="emoji">📐</span> site-que-vende</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#video">Vídeo</a>
@@ -167,7 +168,7 @@
     <a class="sec" href="#limites">Limites</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/site-que-vende" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-site-que-vende" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -180,10 +181,10 @@
       <p class="lead">Sêo sempre os mesmos 5 motivos. Este kit mede os 5 na sua página e diz o que consertar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/site-que-vende" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-site-que-vende" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner do site-que-vende: os 5 padrões, medidos na sua página" width="1400" height="788"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner do site-que-vende: os 5 padrões, medidos na sua página" width="1400" height="788"></figure>
   </div>
 </header>
 
@@ -203,7 +204,7 @@
   <span class="chip">O que é</span>
   <h2>Um auditor que mede, em vez de opinar</h2>
   <p class="sub">Olho treinado cansa e discorda. O auditor abre a página de verdade, em 1440×900 e em 390×844, e mede sempre do mesmo jeito.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Os cinco padrões: espelho, marca-texto, camadas, movimento e amostra grátis, mais o auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Os cinco padrões: espelho, marca-texto, camadas, movimento e amostra grátis, mais o auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📏 Mede a página renderizada</h3><p>Texto da primeira tela, onde a cor do botêo aparece, camadas, o que se move e se existe algo para o visitante experimentar. Sai <code>0 de 5</code> a <code>5 de 5</code>.</p></div>
     <div class="card"><h3>🧾 Entrega a lista de consertos</h3><p>Além do relatório para abrir no navegador, grava o <code>consertar.md</code>: o que falhou e o que fazer, pronto para colar no Claude Code, no Codex ou no Cursor.</p></div>
@@ -432,7 +433,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Baixe o kit e instale o navegador de teste</h3>
     <p>O auditor usa o Playwright, que controla um Chromium próprio. A instalaçêo é feita uma vez.</p>
-<pre>git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
+<pre>git clone https://github.com/linnoff88-dev/arckhe-site-que-vende && cd site-que-vende
 cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -</pre>
   </div></div>
 
@@ -675,8 +676,8 @@ Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/arckhe-site-que-ve
   <div class="wrap">
     <div class="pill">Node.js</div><div class="pill">Playwright</div><div class="pill">Skill para Claude Code</div><div class="pill">Licença MIT</div>
     <p style="margin-top:18px">site-que-vende · kit aberto e gratuito ·
-      <a href="https://github.com/linnoff88-dev/site-que-vende">linnoff88-dev/site-que-vende</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende">linnoff88-dev/site-que-vende</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

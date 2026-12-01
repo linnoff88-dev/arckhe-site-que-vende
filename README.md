@@ -1,10 +1,5 @@
 # site-que-vende
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
 [![site-que-vende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
@@ -20,7 +15,7 @@ calculadora) e um par de páginas de exemplo, uma ruim e uma boa.
 [Guia completo](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/) ·
 [Exemplo ruim](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 de 5) ·
 [Exemplo bom](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 de 5) ·
-[Amostras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/site-que-vende/amostras/exemplo.html)
+[Amostras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/arckhe-site-que-vende/amostras/exemplo.html)
 
 ## Os 5 padrões
 
@@ -32,16 +27,16 @@ calculadora) e um par de páginas de exemplo, uma ruim e uma boa.
 | 4 | Movimento com função | Texto pronto no instante, uma coisa se move por tela, dá para desligar | título em 0,4 s, coisas se movendo por tela, "reduzir movimento" |
 | 5 | Amostra grátis | O visitante prova o resultado antes de deixar o contato | existe ferramenta, ela responde na hora, é curta |
 
-Detalhes e números dos testes: [`cinco-padroes.md`](skill/site-que-vende/referencias/cinco-padroes.md).
+Detalhes e números dos testes: [`cinco-padroes.md`](skill/arckhe-site-que-vende/referencias/cinco-padroes.md).
 
 ## Usar em 2 minutos
 
 ```bash
 git clone https://github.com/linnoff88-dev/arckhe-site-que-vende && cd site-que-vende
-cd skill/site-que-vende/scripts && npm install && npx playwright install chromium && cd -
+cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -
 
-node skill/site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
-# ou um arquivo:  node skill/site-que-vende/scripts/auditar.js minha-pagina/index.html
+node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
+# ou um arquivo:  node skill/arckhe-site-que-vende/scripts/auditar.js minha-pagina/index.html
 ```
 
 Saída (o exemplo ruim deste repositório):
@@ -68,20 +63,20 @@ O que saber antes de rodar:
 - **Qual é o botão principal?** Ele escolhe o maior botão cheio da primeira tela e diz qual escolheu no relatório. Se escolheu errado, marque o certo no HTML com o atributo `data-cta` (`<a data-cta href="...">`), ou, em site que você não pode editar, rode com `--cta "seletor-css"`.
 - Página local que usa arquivos fora da pasta dela (`../`) e não está num repositório git: passe `--raiz <pasta que contém tudo>`. O auditor avisa quando algum arquivo deu 404.
 - Os padrões 1 e 4 são medidos no computador (1440×900) e no celular (390×844); os padrões 2, 3 e 5, no computador.
-- `node skill/site-que-vende/scripts/auditar.js --help` mostra todas as opções.
+- `node skill/arckhe-site-que-vende/scripts/auditar.js --help` mostra todas as opções.
 
 ## O que tem aqui
 
 | Peça | Arquivo | Faz |
 |---|---|---|
-| Auditor | `skill/site-que-vende/scripts/auditar.js` | abre a página (URL ou arquivo), mede os 5 padrões, grava `relatorio.html`, `relatorio.json`, `consertar.md` e as fotos |
-| Medições | `skill/site-que-vende/scripts/medir.js` | o código que roda dentro da página (cor, botão, camadas, movimento, amostra) |
-| Amostras | `skill/site-que-vende/amostras/amostra.js` | `<amostra-calculadora>` e `<amostra-quiz>`: um arquivo, sem dependência, configurados por JSON |
-| Modelo das amostras | `skill/site-que-vende/amostras/exemplo.html` | quiz e calculadora funcionando, para copiar |
-| Skill | `skill/site-que-vende/SKILL.md` | os 5 passos para o agente: brief → medir → consertar → medir → revisão humana |
-| Brief | `skill/site-que-vende/referencias/brief.md` | as perguntas antes do design e o pedido pronto para colar |
-| Chaves das amostras | `skill/site-que-vende/referencias/amostras.md` | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
-| Os 5 padrões | `skill/site-que-vende/referencias/cinco-padroes.md` | a ideia, os números dos testes e o que é medido |
+| Auditor | `skill/arckhe-site-que-vende/scripts/auditar.js` | abre a página (URL ou arquivo), mede os 5 padrões, grava `relatorio.html`, `relatorio.json`, `consertar.md` e as fotos |
+| Medições | `skill/arckhe-site-que-vende/scripts/medir.js` | o código que roda dentro da página (cor, botão, camadas, movimento, amostra) |
+| Amostras | `skill/arckhe-site-que-vende/amostras/amostra.js` | `<amostra-calculadora>` e `<amostra-quiz>`: um arquivo, sem dependência, configurados por JSON |
+| Modelo das amostras | `skill/arckhe-site-que-vende/amostras/exemplo.html` | quiz e calculadora funcionando, para copiar |
+| Skill | `skill/arckhe-site-que-vende/SKILL.md` | os 5 passos para o agente: brief → medir → consertar → medir → revisão humana |
+| Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | as perguntas antes do design e o pedido pronto para colar |
+| Chaves das amostras | `skill/arckhe-site-que-vende/referencias/amostras.md` | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
+| Os 5 padrões | `skill/arckhe-site-que-vende/referencias/cinco-padroes.md` | a ideia, os números dos testes e o que é medido |
 | Exemplos | `exemplos/ruim/` e `exemplos/bom/` | o mesmo negócio fictício: um falha nos 5, o outro passa nos 5 |
 | Testes | `tests/rodar.sh` | 38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor |
 
@@ -93,7 +88,7 @@ O que saber antes de rodar:
 |---|---|---|---|
 | 1 | Brief | responder às perguntas de `referencias/brief.md` (para quem, o que ganha, o que faz agora, três cores, pergunta da amostra) | 👤 + 🧠 |
 | 2 | Página | a IA gera a página com o "pedido pronto" do brief (ou você já tem o site no ar) | 🧠 |
-| 3 | Medir | `node skill/site-que-vende/scripts/auditar.js <url ou arquivo> --saida auditoria` | ⚙️ |
+| 3 | Medir | `node skill/arckhe-site-que-vende/scripts/auditar.js <url ou arquivo> --saida auditoria` | ⚙️ |
 | 4 | Consertar | colar `auditoria/consertar.md` no agente; ele conserta só o que falhou, na ordem 1 → 5 | 🧠 |
 | 5 | Amostra | se o padrão 5 falhou: copiar `amostras/amostra.js` e configurar o quiz ou a calculadora com os números do negócio | 👤 + 🧠 |
 | 6 | Medir de novo | repetir 3 e 4 até `5 de 5` (no máximo 3 voltas; depois disso, decidir com a pessoa) | ⚙️ |
@@ -108,7 +103,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende
 ```
 
 Depois é só pedir: "audita meu site com o site-que-vende" ou "por que meu site não converte?".
-Em outro agente (Codex, Cursor), diga: "leia `skill/site-que-vende/SKILL.md` e siga os passos".
+Em outro agente (Codex, Cursor), diga: "leia `skill/arckhe-site-que-vende/SKILL.md` e siga os passos".
 Sem agente nenhum, o auditor e as amostras funcionam sozinhos.
 
 ## Usar uma amostra no seu site
@@ -129,7 +124,7 @@ Sem agente nenhum, o auditor e as amostras funcionam sozinhos.
 ```
 
 A cor do botão vem da sua página: `:root { --amostra-destaque: #c2410c; }`. Nada é enviado a servidor nenhum.
-Todas as chaves (inclusive `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](skill/site-que-vende/referencias/amostras.md).
+Todas as chaves (inclusive `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](skill/arckhe-site-que-vende/referencias/amostras.md).
 
 ## Limites (leia antes de confiar)
 
@@ -146,10 +141,3 @@ Todas as chaves (inclusive `multiplica`, `margem`, `moeda`, `idioma`): [`amostra
 ## Licença
 
 MIT. As páginas de exemplo usam uma empresa fictícia.
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-

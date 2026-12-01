@@ -1,6 +1,6 @@
 # site-que-vende
 
-[![site-que-vende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/)
+[![site-que-vende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -28,7 +28,7 @@ Detalles y cifras de las pruebas: [`cinco-padroes.md`](skill/arckhe-site-que-ven
 ## Úsalo en 2 minutos
 
 ```bash
-git clone https://github.com/linnoff88-dev/site-que-vende && cd site-que-vende
+git clone https://github.com/linnoff88-dev/arckhe-site-que-vende && cd site-que-vende
 cd skill/arckhe-site-que-vende/scripts && npm install && npx playwright install chromium && cd -
 
 node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
