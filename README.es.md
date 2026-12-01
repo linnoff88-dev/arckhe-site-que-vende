@@ -1,6 +1,6 @@
 # site-que-vende
 
-[![site-que-vende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![site-que-vende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,10 +8,10 @@
 
 site-que-vende es un kit que mide en el navegador los cinco patrones que distinguen un sitio que atrae clientes de un sitio «bonito y barato» hecho con IA, y te dice qué corregir. Abre tu página en una computadora y en un celular, mide texto, color, capas, movimiento y muestra gratis, y devuelve un informe con la lista de correcciones lista para pegar en tu agente de código. Incluye una skill para Claude Code, dos componentes de muestra gratis (quiz y calculadora) y un par de páginas de ejemplo: una mala y una buena.
 
-[Guía completa](https://linnoff88-dev.github.io/arckhe-/guia/es/) ·
-[Ejemplo malo](https://linnoff88-dev.github.io/arckhe-/exemplos/ruim/) (0 de 5) ·
-[Ejemplo bueno](https://linnoff88-dev.github.io/arckhe-/exemplos/bom/) (5 de 5) ·
-[Muestras](https://linnoff88-dev.github.io/arckhe-/skill/arckhe-site-que-vende/amostras/exemplo.html)
+[Guía completa](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/) ·
+[Ejemplo malo](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 de 5) ·
+[Ejemplo bueno](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 de 5) ·
+[Muestras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/arckhe-site-que-vende/amostras/exemplo.html)
 
 ## Los 5 patrones
 

@@ -10,7 +10,9 @@ Kit que mede os 5 padrões do site que vende (auditor Playwright + amostras + sk
 
 ## Self-learning
 
-When I correct you, or you catch yourself making a mistake: before continuing, add the lesson as a one-line rule under ## Lessons, so it never happens again.
+When I correct you, or you catch yourself making a mistake: before continuing, add the lesson as a one-line rule under ## Lessons
+- Ao substituir a base do Pages em README/HTML, não incluir barra final no replace (base + '/guia/' gera '//'): checar com grep por '//' antes do commit. (01/12/2026)
+- No Windows, linhas de HTML gerado podem terminar com '\r': usar rstrip('\r') antes de regex ancorada com $, senão o replace falha silenciosamente. (01/12/2026), so it never happens again.
 
 ## Lessons
 - Medir movimento por mudança de posiçêo (getBoundingClientRect) conta imagem carregando como animaçêo em site real: usar só opacidade, transform, recorte e filtro. (09/11/2026)

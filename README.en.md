@@ -1,6 +1,6 @@
 # site-que-vende
 
-[![site-que-vende](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![site-que-vende](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,10 +8,10 @@
 
 site-que-vende is a kit that measures the five patterns in a browser that distinguish a website that brings in customers from an AI-made “pretty and cheap” website, and tells you what to fix. It opens your page on desktop and mobile, measures text, color, layers, motion, and a free sample, then returns a report with a list of fixes ready to paste into your coding agent. It includes a skill for Claude Code, two free sample components (quiz and calculator), and a pair of example pages, one bad and one good.
 
-[Complete guide](https://linnoff88-dev.github.io/arckhe-/guia/en/) ·
-[Bad example](https://linnoff88-dev.github.io/arckhe-/exemplos/ruim/) (0 of 5) ·
-[Good example](https://linnoff88-dev.github.io/arckhe-/exemplos/bom/) (5 of 5) ·
-[Samples](https://linnoff88-dev.github.io/arckhe-/skill/arckhe-site-que-vende/amostras/exemplo.html)
+[Complete guide](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/) ·
+[Bad example](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 of 5) ·
+[Good example](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 of 5) ·
+[Samples](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/arckhe-site-que-vende/amostras/exemplo.html)
 
 ## The 5 patterns
 
