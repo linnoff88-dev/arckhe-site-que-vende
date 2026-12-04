@@ -154,9 +154,9 @@
   <a class="brand" href="#top"><span class="emoji">📐</span> site-que-vende</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#video">Vídeo</a>
@@ -204,11 +204,11 @@
   <span class="chip">O que é</span>
   <h2>Um auditor que mede, em vez de opinar</h2>
   <p class="sub">Olho treinado cansa e discorda. O auditor abre a página de verdade, em 1440×900 e em 390×844, e mede sempre do mesmo jeito.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Os cinco padrões: espelho, marca-texto, camadas, movimento e amostra grátis, mais o auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/" alt="Os cinco padrões: espelho, marca-texto, camadas, movimento e amostra grátis, mais o auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📏 Mede a página renderizada</h3><p>Texto da primeira tela, onde a cor do botêo aparece, camadas, o que se move e se existe algo para o visitante experimentar. Sai <code>0 de 5</code> a <code>5 de 5</code>.</p></div>
     <div class="card"><h3>🧾 Entrega a lista de consertos</h3><p>Além do relatório para abrir no navegador, grava o <code>consertar.md</code>: o que falhou e o que fazer, pronto para colar no Claude Code, no Codex ou no Cursor.</p></div>
-    <div class="card"><h3>🧮 Traz a amostra grátis pronta</h3><p>Um arquivo, <code>amostra.js</code>, com calculadora e quiz configurados por JSON. Sem dependência, sem rede, sem coletar nada.</p></div>
+    <div class="card"><h3>🧮 Traz a amostra grátis pronta</h3><p>Um arquivo, <code>https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/</code>, com calculadora e quiz configurados por JSON. Sem dependência, sem rede, sem coletar nada.</p></div>
   </div>
 
   <h3 style="margin:34px 0 12px;font-size:1.1rem">O que vem no repositório</h3>
@@ -216,7 +216,7 @@
     <tr><th>Peça</th><th>Arquivo</th><th>Faz</th></tr>
     <tr><td>Auditor</td><td><code>skill/arckhe-site-que-vende/scripts/auditar.js</code></td><td>abre a página (URL ou arquivo), mede os 5 padrões, grava <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code> e as fotos</td></tr>
     <tr><td>Medições</td><td><code>skill/arckhe-site-que-vende/scripts/medir.js</code></td><td>o código que roda dentro da página (cor, botêo, camadas, movimento, amostra)</td></tr>
-    <tr><td>Amostras</td><td><code>skill/arckhe-site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> e <code>&lt;amostra-quiz&gt;</code>: um arquivo, sem dependência, configurados por JSON</td></tr>
+    <tr><td>Amostras</td><td><code>skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/</code></td><td><code>&lt;amostra-calculadora&gt;</code> e <code>&lt;amostra-quiz&gt;</code>: um arquivo, sem dependência, configurados por JSON</td></tr>
     <tr><td>Skill</td><td><code>skill/arckhe-site-que-vende/SKILL.md</code></td><td>os 5 passos para o agente: brief, medir, consertar, medir de novo, revisêo humana</td></tr>
     <tr><td>Brief</td><td><code>skill/arckhe-site-que-vende/referencias/brief.md</code></td><td>as perguntas antes do design e o pedido pronto para colar</td></tr>
     <tr><td>Exemplos</td><td><code>exemplos/ruim/</code> e <code>exemplos/bom/</code></td><td>o mesmo negócio fictício: um falha nos 5, o outro passa nos 5</td></tr>
@@ -515,7 +515,7 @@ O que consertar (cole no seu agente): auditoria/consertar.md</pre>
 <pre>mkdir -p ~/.claude/skills
 ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
       <p>O Claude Code lê <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> quando uma sessêo começa. Abra uma sessêo nova e peça: "audita meu site com o site-que-vende" ou "por que meu site nêo converte?". Se ele nêo carregar sozinho, diga: "leia <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> e siga os passos".</p>
-      <p style="margin-top:.7em">Dentro do <code>SKILL.md</code>, os caminhos (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) sêo relativos à pasta da skill, que ele chama de <code>$KIT</code>. O agente trabalha na pasta do seu site: chama o auditor por <code>node $KIT/scripts/auditar.js</code> e copia <code>$KIT/amostras/amostra.js</code> para dentro do site.</p>
+      <p style="margin-top:.7em">Dentro do <code>SKILL.md</code>, os caminhos (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) sêo relativos à pasta da skill, que ele chama de <code>$KIT</code>. O agente trabalha na pasta do seu site: chama o auditor por <code>node $KIT/scripts/auditar.js</code> e copia <code>$KIT/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/</code> para dentro do site.</p>
     </div>
     <div class="card">
       <h3>Em outro agente, ou sem agente</h3>
@@ -531,7 +531,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
 <section id="amostras"><div class="wrap">
   <span class="chip">Amostras grátis</span>
   <h2>Calculadora e quiz prontos para colar</h2>
-  <p class="sub">Copie <code>skill/arckhe-site-que-vende/amostras/amostra.js</code> para o seu site, cole a tag e troque o JSON pelos números do seu negócio. Nada é enviado a servidor nenhum.</p>
+  <p class="sub">Copie <code>skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/</code> para o seu site, cole a tag e troque o JSON pelos números do seu negócio. Nada é enviado a servidor nenhum.</p>
 
   <div class="two">
     <div>
@@ -547,7 +547,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
     "botao": {"texto": "Receber o orçamento exato", "href": "#contato"} }
   &lt;/script&gt;
 &lt;/amostra-calculadora&gt;
-&lt;script src="amostra.js"&gt;&lt;/script&gt;</pre>
+&lt;script src="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/"&gt;&lt;/script&gt;</pre>
       <p class="mut" style="font-size:.95rem">A cor do botêo vem da sua página:</p>
 <pre>:root { --amostra-destaque: #c2410c; }</pre>
       <p class="mut" style="font-size:.95rem">Também dá para ajustar <code>--amostra-destaque-texto</code>, <code>--amostra-fundo</code>, <code>--amostra-texto</code>, <code>--amostra-borda</code> e <code>--amostra-raio</code>. A amostra herda a fonte da página e nêo tem animaçêo.</p>
@@ -574,7 +574,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
         }
         </script>
       </amostra-calculadora>
-      <p class="src">Mexa na área e no acabamento: o resultado muda na hora. É isso que o padrêo 5 mede. <a href="../skill/arckhe-site-que-vende/amostras/exemplo.html">Ver o quiz e a calculadora na página de modelo</a>.</p>
+      <p class="src">Mexa na área e no acabamento: o resultado muda na hora. É isso que o padrêo 5 mede. <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">Ver o quiz e a calculadora na página de modelo</a>.</p>
     </div>
   </div>
 
@@ -619,7 +619,7 @@ Para quem é: &lt;1&gt;
 O que a pessoa ganha: &lt;2&gt;
 Açêo principal (um botêo, marcado com data-cta): &lt;3&gt;
 Palavra que ela usa: &lt;4&gt;
-Amostra grátis (responde a "&lt;5&gt;"): copie o arquivo amostra.js do kit site-que-vende (skill/arckhe-site-que-vende/amostras/) para este site e use &lt;amostra-calculadora&gt; ou &lt;amostra-quiz&gt;; os números sêo estes: &lt;...&gt;
+Amostra grátis (responde a "&lt;5&gt;"): copie o arquivo https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/ do kit site-que-vende (skill/arckhe-site-que-vende/amostras/) para este site e use &lt;amostra-calculadora&gt; ou &lt;amostra-quiz&gt;; os números sêo estes: &lt;...&gt;
 Cores: fundo &lt;hex&gt;, estrutura &lt;hex&gt;, destaque &lt;hex&gt; (destaque só em botões e links).
 Primeira tela: título, uma linha de apoio e o botêo, prontos sem animaçêo, com uma foto real no fundo.
 Uma peça atravessa a borda da primeira seçêo. Sombra só no botêo e no cartêo principal.
@@ -648,7 +648,7 @@ Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/arckhe-site-que-ve
     <tr><td>2</td><td>Página</td><td>a IA gera a página com o pedido pronto do brief (ou você já tem o site no ar)</td><td>🧠 IA</td></tr>
     <tr><td>3</td><td>Medir</td><td><code>node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url ou arquivo&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
     <tr><td>4</td><td>Consertar</td><td>colar <code>auditoria/consertar.md</code> no agente; ele conserta só o que falhou, na ordem 1 a 5</td><td>🧠 IA</td></tr>
-    <tr><td>5</td><td>Amostra</td><td>se o padrêo 5 falhou: copiar <code>amostras/amostra.js</code> e configurar o quiz ou a calculadora com os números do negócio</td><td>👤 você, com a 🧠 IA</td></tr>
+    <tr><td>5</td><td>Amostra</td><td>se o padrêo 5 falhou: copiar <code>amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/</code> e configurar o quiz ou a calculadora com os números do negócio</td><td>👤 você, com a 🧠 IA</td></tr>
     <tr><td>6</td><td>Medir de novo</td><td>repetir 3 e 4 até <code>5 de 5</code> (no máximo 3 voltas; depois disso, a decisêo é sua)</td><td>⚙️ script</td></tr>
     <tr><td>7</td><td>Revisêo humana e publicar</td><td>olhar <code>desktop-tela1.png</code> e <code>celular-tela1.png</code>, responder às três perguntas do espelho, publicar</td><td>👤 você</td></tr>
   </table></div>
@@ -677,11 +677,11 @@ Depois rode o auditor do kit: node &lt;pasta-do-kit&gt;/skill/arckhe-site-que-ve
     <div class="pill">Node.js</div><div class="pill">Playwright</div><div class="pill">Skill para Claude Code</div><div class="pill">Licença MIT</div>
     <p style="margin-top:18px">site-que-vende · kit aberto e gratuito ·
       <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende">linnoff88-dev/site-que-vende</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/">ARCKHÉ AI</a></p>
+      <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
-<script src="../skill/arckhe-site-que-vende/amostras/amostra.js"></script>
+<script src="../skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/"></script>
 <script>
   (function(){
     var KEY='site-que-vende-theme';

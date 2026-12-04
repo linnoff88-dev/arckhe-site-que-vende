@@ -1,6 +1,6 @@
 # site-que-vende
 
-[![site-que-vende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/)
+[![site-que-vende](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/)](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,7 +11,7 @@ site-que-vende es un kit que mide en el navegador los cinco patrones que disting
 [Guía completa](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/es/) ·
 [Ejemplo malo](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 de 5) ·
 [Ejemplo bueno](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 de 5) ·
-[Muestras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/arckhe-site-que-vende/amostras/exemplo.html)
+[Muestras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill)
 
 ## Los 5 patrones
 
@@ -23,7 +23,7 @@ site-que-vende es un kit que mide en el navegador los cinco patrones que disting
 | 4 | Movimiento con función | El texto aparece de inmediato, algo se mueve por pantalla y se puede desactivar | título en 0,4 s, elementos que se mueven por pantalla, «reducir movimiento» |
 | 5 | Muestra gratis | El visitante prueba el resultado antes de dejar sus datos de contacto | si hay una herramienta, si responde al instante y si es breve |
 
-Detalles y cifras de las pruebas: [`cinco-padroes.md`](skill/arckhe-site-que-vende/referencias/cinco-padroes.md).
+Detalles y cifras de las pruebas: [`cinco-padroes.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/).
 
 ## Úsalo en 2 minutos
 
@@ -73,8 +73,8 @@ Qué debes saber antes de ejecutar:
 | Modelo de las muestras | `skill/arckhe-site-que-vende/amostras/exemplo.html` | quiz y calculadora en funcionamiento, para copiar |
 | Skill | `skill/arckhe-site-que-vende/SKILL.md` | los 5 pasos para el agente: brief → medir → corregir → medir → revisión humana |
 | Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | las preguntas previas al diseño y el pedido listo para pegar |
-| Claves de las muestras | `skill/arckhe-site-que-vende/referencias/amostras.md` | todas las claves del JSON del quiz y de la calculadora, las variables de color y el evento de resultado |
-| Los 5 patrones | `skill/arckhe-site-que-vende/referencias/cinco-padroes.md` | la idea, las cifras de las pruebas y lo que se mide |
+| Claves de las muestras | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | todas las claves del JSON del quiz y de la calculadora, las variables de color y el evento de resultado |
+| Los 5 patrones | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | la idea, las cifras de las pruebas y lo que se mide |
 | Ejemplos | `exemplos/ruim/` y `exemplos/bom/` | el mismo negocio ficticio: uno falla en los 5 patrones y el otro los supera |
 | Pruebas | `tests/rodar.sh` | 38 verificaciones: el malo falla por el motivo correcto, el bueno pasa, las muestras funcionan y 7 casos que ya engañaron al auditor |
 
@@ -122,7 +122,7 @@ Sin ningún agente, el auditor y las muestras funcionan por sí solos.
 ```
 
 El color del botón viene de tu página: `:root { --amostra-destaque: #c2410c; }`. No se envía nada a ningún servidor.
-Todas las claves (incluidas `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](skill/arckhe-site-que-vende/referencias/amostras.md).
+Todas las claves (incluidas `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/).
 
 ## Límites (lee antes de confiar)
 

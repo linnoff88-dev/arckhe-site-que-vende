@@ -154,9 +154,9 @@
   <a class="brand" href="#top"><span class="emoji">📐</span> site-que-vende</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#video">Video</a>
@@ -184,7 +184,7 @@
         <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-site-que-vende" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="site-que-vende banner: the 5 patterns measured on your page" width="1400" height="788"></figure>
+    <figure><img src="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/" alt="site-que-vende banner: the 5 patterns measured on your page" width="1400" height="788"></figure>
   </div>
 </header>
 
@@ -204,11 +204,11 @@
   <span class="chip">What it is</span>
   <h2>An auditor that measures instead of giving opinions</h2>
   <p class="sub">A trained eye gets tired and disagrees. The auditor opens the actual page at 1440×900 and 390×844, then measures it the same way every time.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The five patterns: mirror, highlighter, layers, motion, and free sample, plus the auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/" alt="The five patterns: mirror, highlighter, layers, motion, and free sample, plus the auditor" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📏 Measures the rendered page</h3><p>First screen text, where the button's accent color appears, layers, what moves, and whether visitors have something to try. The score ranges from <code>0 de 5</code> to <code>5 de 5</code>.</p></div>
     <div class="card"><h3>🧾 Provides a fix list</h3><p>Along with a report you can open in a browser, it saves <code>consertar.md</code>: what failed and what to do, ready to paste into Claude Code, Codex, or Cursor.</p></div>
-    <div class="card"><h3>🧮 Includes a ready-to-use free sample</h3><p>One file, <code>amostra.js</code>, with a calculator and quiz configured with JSON. No dependencies, no network, no data collection.</p></div>
+    <div class="card"><h3>🧮 Includes a ready-to-use free sample</h3><p>One file, <code>https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/</code>, with a calculator and quiz configured with JSON. No dependencies, no network, no data collection.</p></div>
   </div>
 
   <h3 style="margin:34px 0 12px;font-size:1.1rem">What’s in the repository</h3>
@@ -216,7 +216,7 @@
     <tr><th>Component</th><th>File</th><th>What it does</th></tr>
     <tr><td>Auditor</td><td><code>skill/arckhe-site-que-vende/scripts/auditar.js</code></td><td>opens the page (URL or file), measures the 5 patterns, saves <code>relatorio.html</code>, <code>relatorio.json</code>, <code>consertar.md</code>, and screenshots</td></tr>
     <tr><td>Measurements</td><td><code>skill/arckhe-site-que-vende/scripts/medir.js</code></td><td>the code that runs inside the page (color, button, layers, motion, sample)</td></tr>
-    <tr><td>Samples</td><td><code>skill/arckhe-site-que-vende/amostras/amostra.js</code></td><td><code>&lt;amostra-calculadora&gt;</code> and <code>&lt;amostra-quiz&gt;</code>: one file, no dependencies, configured with JSON</td></tr>
+    <tr><td>Samples</td><td><code>skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/</code></td><td><code>&lt;amostra-calculadora&gt;</code> and <code>&lt;amostra-quiz&gt;</code>: one file, no dependencies, configured with JSON</td></tr>
     <tr><td>Skill</td><td><code>skill/arckhe-site-que-vende/SKILL.md</code></td><td>the 5 steps for the agent: brief, measure, fix, measure again, human review</td></tr>
     <tr><td>Brief</td><td><code>skill/arckhe-site-que-vende/referencias/brief.md</code></td><td>the questions to ask before design and the ready-to-paste request</td></tr>
     <tr><td>Examples</td><td><code>exemplos/ruim/</code> and <code>exemplos/bom/</code></td><td>the same fictional business: one fails all 5, the other passes all 5</td></tr>
@@ -538,7 +538,7 @@ What to fix (paste into your agent): auditoria/consertar.md</pre>
 <pre>mkdir -p ~/.claude/skills
 ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
       <p>Claude Code reads <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> when a session starts. Open a new session and ask: "audit my site with site-que-vende" or "why isn’t my site converting?". If it doesn’t load automatically, say: "read <code>~/.claude/skills/arckhe-site-que-vende/SKILL.md</code> and follow the steps".</p>
-      <p style="margin-top:.7em">Inside <code>SKILL.md</code>, the paths (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) are relative to the skill folder, which it calls <code>$KIT</code>. The agent works in your site's folder: it calls the auditor with <code>node $KIT/scripts/auditar.js</code> and copies <code>$KIT/amostras/amostra.js</code> into the site.</p>
+      <p style="margin-top:.7em">Inside <code>SKILL.md</code>, the paths (<code>scripts/</code>, <code>amostras/</code>, <code>referencias/</code>) are relative to the skill folder, which it calls <code>$KIT</code>. The agent works in your site's folder: it calls the auditor with <code>node $KIT/scripts/auditar.js</code> and copies <code>$KIT/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/</code> into the site.</p>
     </div>
     <div class="card">
       <h3>In another agent, or without an agent</h3>
@@ -554,7 +554,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
 <section id="amostras"><div class="wrap">
   <span class="chip">Free samples</span>
   <h2>Ready-to-paste calculator and quiz</h2>
-  <p class="sub">Copy <code>skill/arckhe-site-que-vende/amostras/amostra.js</code> to your site, paste the tag, and replace the JSON with your business numbers. Nothing is sent to any server.</p>
+  <p class="sub">Copy <code>skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/</code> to your site, paste the tag, and replace the JSON with your business numbers. Nothing is sent to any server.</p>
 
   <div class="two">
     <div>
@@ -570,7 +570,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
     "botao": {"texto": "Receber o orçamento exato", "href": "#contato"} }
   &lt;/script&gt;
 &lt;/amostra-calculadora&gt;
-&lt;script src="amostra.js"&gt;&lt;/script&gt;</pre>
+&lt;script src="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/"&gt;&lt;/script&gt;</pre>
       <p class="mut" style="font-size:.95rem">The button’s color comes from your page:</p>
 <pre>:root { --amostra-destaque: #c2410c; }</pre>
       <p class="mut" style="font-size:.95rem">You can also adjust <code>--amostra-destaque-texto</code>, <code>--amostra-fundo</code>, <code>--amostra-texto</code>, <code>--amostra-borda</code>, and <code>--amostra-raio</code>. The sample inherits the page’s font and has no animation.</p>
@@ -641,7 +641,7 @@ ln -s "$PWD/skill/site-que-vende" ~/.claude/skills/site-que-vende</pre>
         }
         </script>
       </amostra-calculadora>
-      <p class="src">Adjust the area and finish: the result changes right away. That’s what pattern 5 measures. <a href="../../skill/arckhe-site-que-vende/amostras/exemplo.html">See the quiz and calculator on the sample page</a> (in Portuguese).</p>
+      <p class="src">Adjust the area and finish: the result changes right away. That’s what pattern 5 measures. <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">See the quiz and calculator on the sample page</a> (in Portuguese).</p>
     </div>
   </div>
 
@@ -686,7 +686,7 @@ Who it is for: &lt;1&gt;
 What the person gains: &lt;2&gt;
 Main action (one button, marked with data-cta): &lt;3&gt;
 Word they use: &lt;4&gt;
-Free sample (answers "&lt;5&gt;"): copy the amostra.js file from the site-que-vende kit (skill/arckhe-site-que-vende/amostras/) to this site and use &lt;amostra-calculadora&gt; or &lt;amostra-quiz&gt;; these are the numbers: &lt;...&gt;
+Free sample (answers "&lt;5&gt;"): copy the https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/ file from the site-que-vende kit (skill/arckhe-site-que-vende/amostras/) to this site and use &lt;amostra-calculadora&gt; or &lt;amostra-quiz&gt;; these are the numbers: &lt;...&gt;
 Colors: background &lt;hex&gt;, structure &lt;hex&gt;, accent &lt;hex&gt; (accent only on buttons and links).
 First screen: headline, one supporting line, and the button, ready without animation, with a real photo in the background.
 One element crosses the edge of the first section. Shadow only on the button and the main card.
@@ -715,7 +715,7 @@ Then run the kit's auditor: node &lt;kit-folder&gt;/skill/arckhe-site-que-vende/
     <tr><td>2</td><td>Page</td><td>AI generates the page using the completed brief (or your site is already live)</td><td>🧠 AI</td></tr>
     <tr><td>3</td><td>Measure</td><td><code>node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url or file&gt; --saida auditoria</code></td><td>⚙️ script</td></tr>
     <tr><td>4</td><td>Fix</td><td>paste <code>auditoria/consertar.md</code> into the agent; it fixes only what failed, in order from 1 to 5</td><td>🧠 AI</td></tr>
-    <tr><td>5</td><td>Sample</td><td>if pattern 5 failed: copy <code>amostras/amostra.js</code> and set up the quiz or calculator with your business numbers</td><td>👤 you, with 🧠 AI</td></tr>
+    <tr><td>5</td><td>Sample</td><td>if pattern 5 failed: copy <code>amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/</code> and set up the quiz or calculator with your business numbers</td><td>👤 you, with 🧠 AI</td></tr>
     <tr><td>6</td><td>Measure again</td><td>repeat 3 and 4 until <code>5 de 5</code> (up to 3 rounds; after that, the decision is yours)</td><td>⚙️ script</td></tr>
     <tr><td>7</td><td>Human review and publish</td><td>look at <code>desktop-tela1.png</code> and <code>celular-tela1.png</code>, answer the three mirror test questions, publish</td><td>👤 you</td></tr>
   </table></div>
@@ -744,11 +744,11 @@ Then run the kit's auditor: node &lt;kit-folder&gt;/skill/arckhe-site-que-vende/
     <div class="pill">Node.js</div><div class="pill">Playwright</div><div class="pill">Skill for Claude Code</div><div class="pill">MIT License</div>
     <p style="margin-top:18px">site-que-vende · open and free kit ·
       <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende">linnoff88-dev/site-que-vende</a> ·
-      <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/arckhe-ai/">ARCKHÉ AI</a></p>
+      <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
-<script src="../../skill/arckhe-site-que-vende/amostras/amostra.js"></script>
+<script src="../../skill/arckhe-site-que-vende/amostras/https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/"></script>
 <script>
   (function(){
     var KEY='site-que-vende-theme';
