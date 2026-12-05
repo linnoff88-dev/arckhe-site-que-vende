@@ -1,74 +1,41 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-site-que-vende — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-site-que-vende</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/">Guia</a></div>
-<div class="wrap">
-<h1>site-que-vende</h1>
-<p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/"><img src="capa/capa.png" alt="[site-que-vende"></a></p>
-<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
-<h2>O que é</h2>
-<p>O site-que-vende é um kit que mede, no navegador, os cinco padrões que separam o site que traz cliente do site</p>
-<p>"bonito e barato" feito com IA, e diz o que consertar. Ele abre a sua página no computador e no celular, mede</p>
-<p>texto, cor, camadas, movimento e amostra grátis, e devolve um relatório com a lista de consertos pronta para colar</p>
-<p>no seu agente de código. Vem com uma skill para o Claude Code, dois componentes de amostra grátis (quiz e</p>
-<p>calculadora) e um par de páginas de exemplo, uma ruim e uma boa.</p>
-<p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/">Guia completo</a> ·</p>
-<p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/">Exemplo ruim</a> (0 de 5) ·</p>
-<p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/">Exemplo bom</a> (5 de 5) ·</p>
-<p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/skill">Amostras</a></p>
-<h2>Os 5 padrões</h2>
-<table>
-<tr><th>#</th><th>Padrão</th><th>Em uma frase</th><th>O auditor mede</th></tr>
-<tr><th>1</th><th>Teste do espelho</th><th>A primeira tela diz para quem é, o que a pessoa ganha e o que fazer agora</th><th>título genérico, botão na 1ª tela (computador e celular), texto do botão, botões disputando</th></tr>
-<tr><th>2</th><th>Regra do marca-texto</th><th>A cor de destaque só aparece no que é clique (60/30/10)</th><th>onde a cor do botão aparece fora de clique, quanto da página ela ocupa</th></tr>
-<tr><th>3</th><th>Frente, meio e fundo</th><th>Cenário atrás, conteúdo no meio, botão na frente</th><th>fundo da 1ª tela, peça atravessando a borda, quantas sombras</th></tr>
-<tr><th>4</th><th>Movimento com função</th><th>Texto pronto no instante, uma coisa se move por tela, dá para desligar</th><th>título em 0,4 s, coisas se movendo por tela, &quot;reduzir movimento&quot;</th></tr>
-<tr><th>5</th><th>Amostra grátis</th><th>O visitante prova o resultado antes de deixar o contato</th><th>existe ferramenta, ela responde na hora, é curta</th></tr>
-</table>
-<p>Detalhes e números dos testes: <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/"><code>cinco-padroes.md</code></a>.</p>
-<h2>Usar em 2 minutos</h2>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-site-que-vende — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-site-que-vende/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-site-que-vende</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/">Guia</a></div> <div class="wrap"> <h1>site-que-vende</h1> <p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/"><img src="capa/capa.png" alt="[site-que-vende"></a></p> <p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p> <h2>O que é</h2> <p>O site-que-vende é um kit que mede, no navegador, os cinco padrões que separam o site que traz cliente do site</p> <p>"bonito e barato" feito com IA, e diz o que consertar. Ele abre a sua página no computador e no celular, mede</p> <p>texto, cor, camadas, movimento e amostra grátis, e devolve um relatório com a lista de consertos pronta para colar</p> <p>no seu agente de código. Vem com uma skill para o Claude Code, dois componentes de amostra grátis (quiz e</p> <p>calculadora) e um par de páginas de exemplo, uma ruim e uma boa.</p> <p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/">Guia completo</a> ·</p> <p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/">Exemplo ruim</a> (0 de 5) ·</p> <p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/">Exemplo bom</a> (5 de 5) ·</p> <p><a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/skill">Amostras</a></p> <h2>Os 5 padrões</h2> <table> <tr><th>#</th><th>Padrão</th><th>Em uma frase</th><th>O auditor mede</th></tr> <tr><th>1</th><th>Teste do espelho</th><th>A primeira tela diz para quem é, o que a pessoa ganha e o que fazer agora</th><th>título genérico, botão na 1ª tela (computador e celular), texto do botão, botões disputando</th></tr> <tr><th>2</th><th>Regra do marca-texto</th><th>A cor de destaque só aparece no que é clique (60/30/10)</th><th>onde a cor do botão aparece fora de clique, quanto da página ela ocupa</th></tr> <tr><th>3</th><th>Frente, meio e fundo</th><th>Cenário atrás, conteúdo no meio, botão na frente</th><th>fundo da 1ª tela, peça atravessando a borda, quantas sombras</th></tr> <tr><th>4</th><th>Movimento com função</th><th>Texto pronto no instante, uma coisa se move por tela, dá para desligar</th><th>título em 0,4 s, coisas se movendo por tela, &quot;reduzir movimento&quot;</th></tr> <tr><th>5</th><th>Amostra grátis</th><th>O visitante prova o resultado antes de deixar o contato</th><th>existe ferramenta, ela responde na hora, é curta</th></tr> </table> <p>Detalhes e números dos testes: <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/"><code>cinco-padroes.md</code></a>.</p> <h2>Usar em 2 minutos</h2> <pre>
 git clone https://github.com/linnoff88-dev/arckhe-site-que-vende &amp;&amp; cd site-que-vende
 cd skill/arckhe-site-que-vende/scripts &amp;&amp; npm install &amp;&amp; npx playwright install chromium &amp;&amp; cd -
 
 node skill/arckhe-site-que-vende/scripts/auditar.js https://seusite.com.br --saida auditoria
 # ou um arquivo:  node skill/arckhe-site-que-vende/scripts/auditar.js minha-pagina/index.html
-</pre>
-<p>Saída (o exemplo ruim deste repositório):</p>
-<pre>
+</pre> <p>Saída (o exemplo ruim deste repositório):</p> <pre>
 FALHA  1. Teste do espelho
          - Título genérico: &quot;Soluções inovadoras de agendamento com IA&quot; serve para qualquer empresa
          - O botão diz &quot;Enviar&quot;: não conta o que acontece depois do clique.
@@ -77,55 +44,9 @@ FALHA  2. Regra do marca-texto
 ...
 0 de 5 padrões passam.  Relatório: auditoria/relatorio.html
 O que consertar (cole no seu agente): auditoria/consertar.md
-</pre>
-<p>Código de saída: <code>0</code> passou nos cinco, <code>1</code> algum falhou, <code>2</code> erro de uso ou a página não abriu. Serve em CI.</p>
-<p>O que saber antes de rodar:</p>
-<ul>
-<li>Cada auditoria leva de 20 a 60 segundos e grava de 1 a 20 MB em <code>auditoria/</code> (fotos e relatório). Ponha <code>auditoria/</code> no <code>.gitignore</code> do site.</li>
-<li>A página é aberta 4 vezes (computador e celular, com e sem "reduzir movimento"): o que ela envia sozinha ao abrir, como analytics, sai 4 vezes. Ao mexer na amostra, o auditor barra todo pedido de rede (envio, GET com dados, pixel, WebSocket), menos arquivos estáticos do próprio site. A lista de títulos genéricos é fixa e erra nos dois sentidos: confira o título você mesmo.</li>
-<li>Enquanto testa a amostra, o auditor barra todo envio da página (formulário, <code>fetch</code>, qualquer pedido que não seja GET) e toda saída para outro endereço. Nada é enviado ao site, e o relatório lista o que foi barrado.</li>
-<li>O auditor rola a página e <strong>mexe nos controles</strong> da amostra (sliders, opções, botões) para ver se ela responde. Ele <strong>não envia formulário e não segue link</strong>.</li>
-<li><strong>Qual é o botão principal?</strong> Ele escolhe o maior botão cheio da primeira tela e diz qual escolheu no relatório. Se escolheu errado, marque o certo no HTML com o atributo <code>data-cta</code> (<code><a data-cta href="..."></code>), ou, em site que você não pode editar, rode com <code>--cta "seletor-css"</code>.</li>
-<li>Página local que usa arquivos fora da pasta dela (<code>../</code>) e não está num repositório git: passe <code>--raiz <pasta que contém tudo></code>. O auditor avisa quando algum arquivo deu 404.</li>
-<li>Os padrões 1 e 4 são medidos no computador (1440×900) e no celular (390×844); os padrões 2, 3 e 5, no computador.</li>
-<li><code>node skill/arckhe-site-que-vende/scripts/auditar.js --help</code> mostra todas as opções.</li>
-</ul>
-<h2>O que tem aqui</h2>
-<table>
-<tr><th>Peça</th><th>Arquivo</th><th>Faz</th></tr>
-<tr><th>Auditor</th><th>`skill/arckhe-site-que-vende/scripts/auditar.js`</th><th>abre a página (URL ou arquivo), mede os 5 padrões, grava `relatorio.html`, `relatorio.json`, `consertar.md` e as fotos</th></tr>
-<tr><th>Medições</th><th>`skill/arckhe-site-que-vende/scripts/medir.js`</th><th>o código que roda dentro da página (cor, botão, camadas, movimento, amostra)</th></tr>
-<tr><th>Amostras</th><th>`skill/arckhe-site-que-vende/amostras/amostra.js`</th><th>`&lt;amostra-calculadora&gt;` e `&lt;amostra-quiz&gt;`: um arquivo, sem dependência, configurados por JSON</th></tr>
-<tr><th>Modelo das amostras</th><th>`skill/arckhe-site-que-vende/amostras/exemplo.html`</th><th>quiz e calculadora funcionando, para copiar</th></tr>
-<tr><th>Skill</th><th>`skill/arckhe-site-que-vende/SKILL.md`</th><th>os 5 passos para o agente: brief → medir → consertar → medir → revisão humana</th></tr>
-<tr><th>Brief</th><th>`skill/arckhe-site-que-vende/referencias/brief.md`</th><th>as perguntas antes do design e o pedido pronto para colar</th></tr>
-<tr><th>Chaves das amostras</th><th>`https://linnoff88-dev.github.io/arckhe-site-que-vende/`</th><th>todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado</th></tr>
-<tr><th>Os 5 padrões</th><th>`https://linnoff88-dev.github.io/arckhe-site-que-vende/`</th><th>a ideia, os números dos testes e o que é medido</th></tr>
-<tr><th>Exemplos</th><th>`exemplos/ruim/` e `exemplos/bom/`</th><th>o mesmo negócio fictício: um falha nos 5, o outro passa nos 5</th></tr>
-<tr><th>Testes</th><th>`tests/rodar.sh`</th><th>38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor</th></tr>
-</table>
-<h2>O processo, do início ao fim (7 passos)</h2>
-<p>🧠 = sessão com a pessoa (gasta tokens) · ⚙️ = script (zero token) · 👤 = você</p>
-<table>
-<tr><th>#</th><th>Passo</th><th>Comando / o que acontece</th><th>Quem</th></tr>
-<tr><th>1</th><th>Brief</th><th>responder às perguntas de `referencias/brief.md` (para quem, o que ganha, o que faz agora, três cores, pergunta da amostra)</th><th>👤 + 🧠</th></tr>
-<tr><th>2</th><th>Página</th><th>a IA gera a página com o &quot;pedido pronto&quot; do brief (ou você já tem o site no ar)</th><th>🧠</th></tr>
-<tr><th>3</th><th>Medir</th><th>`node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url ou arquivo&gt; --saida auditoria`</th><th>⚙️</th></tr>
-<tr><th>4</th><th>Consertar</th><th>colar `auditoria/consertar.md` no agente; ele conserta só o que falhou, na ordem 1 → 5</th><th>🧠</th></tr>
-<tr><th>5</th><th>Amostra</th><th>se o padrão 5 falhou: copiar `amostras/amostra.js` e configurar o quiz ou a calculadora com os números do negócio</th><th>👤 + 🧠</th></tr>
-<tr><th>6</th><th>Medir de novo</th><th>repetir 3 e 4 até `5 de 5` (no máximo 3 voltas; depois disso, decidir com a pessoa)</th><th>⚙️</th></tr>
-<tr><th>7</th><th>Revisão humana e publicar</th><th>olhar `desktop-tela1.png` e `celular-tela1.png`, responder às três perguntas do espelho, publicar</th><th>👤</th></tr>
-</table>
-<p>Testes do kit: <code>bash tests/rodar.sh</code>.</p>
-<h2>Instalar a skill no Claude Code</h2>
-<pre>
+</pre> <p>Código de saída: <code>0</code> passou nos cinco, <code>1</code> algum falhou, <code>2</code> erro de uso ou a página não abriu. Serve em CI.</p> <p>O que saber antes de rodar:</p> <ul> <li>Cada auditoria leva de 20 a 60 segundos e grava de 1 a 20 MB em <code>auditoria/</code> (fotos e relatório). Ponha <code>auditoria/</code> no <code>.gitignore</code> do site.</li> <li>A página é aberta 4 vezes (computador e celular, com e sem "reduzir movimento"): o que ela envia sozinha ao abrir, como analytics, sai 4 vezes. Ao mexer na amostra, o auditor barra todo pedido de rede (envio, GET com dados, pixel, WebSocket), menos arquivos estáticos do próprio site. A lista de títulos genéricos é fixa e erra nos dois sentidos: confira o título você mesmo.</li> <li>Enquanto testa a amostra, o auditor barra todo envio da página (formulário, <code>fetch</code>, qualquer pedido que não seja GET) e toda saída para outro endereço. Nada é enviado ao site, e o relatório lista o que foi barrado.</li> <li>O auditor rola a página e <strong>mexe nos controles</strong> da amostra (sliders, opções, botões) para ver se ela responde. Ele <strong>não envia formulário e não segue link</strong>.</li> <li><strong>Qual é o botão principal?</strong> Ele escolhe o maior botão cheio da primeira tela e diz qual escolheu no relatório. Se escolheu errado, marque o certo no HTML com o atributo <code>data-cta</code> (<code><a data-cta href="..."></a></code>), ou, em site que você não pode editar, rode com <code>--cta "seletor-css"</code>.</li> <li>Página local que usa arquivos fora da pasta dela (<code>../</code>) e não está num repositório git: passe <code>--raiz <pasta que contém tudo></pasta></code>. O auditor avisa quando algum arquivo deu 404.</li> <li>Os padrões 1 e 4 são medidos no computador (1440×900) e no celular (390×844); os padrões 2, 3 e 5, no computador.</li> <li><code>node skill/arckhe-site-que-vende/scripts/auditar.js --help</code> mostra todas as opções.</li> </ul> <h2>O que tem aqui</h2> <table> <tr><th>Peça</th><th>Arquivo</th><th>Faz</th></tr> <tr><th>Auditor</th><th>`skill/arckhe-site-que-vende/scripts/auditar.js`</th><th>abre a página (URL ou arquivo), mede os 5 padrões, grava `relatorio.html`, `relatorio.json`, `consertar.md` e as fotos</th></tr> <tr><th>Medições</th><th>`skill/arckhe-site-que-vende/scripts/medir.js`</th><th>o código que roda dentro da página (cor, botão, camadas, movimento, amostra)</th></tr> <tr><th>Amostras</th><th>`skill/arckhe-site-que-vende/amostras/amostra.js`</th><th>`&lt;amostra-calculadora&gt;` e `&lt;amostra-quiz&gt;`: um arquivo, sem dependência, configurados por JSON</th></tr> <tr><th>Modelo das amostras</th><th>`skill/arckhe-site-que-vende/amostras/exemplo.html`</th><th>quiz e calculadora funcionando, para copiar</th></tr> <tr><th>Skill</th><th>`skill/arckhe-site-que-vende/SKILL.md`</th><th>os 5 passos para o agente: brief → medir → consertar → medir → revisão humana</th></tr> <tr><th>Brief</th><th>`skill/arckhe-site-que-vende/referencias/brief.md`</th><th>as perguntas antes do design e o pedido pronto para colar</th></tr> <tr><th>Chaves das amostras</th><th>`https://linnoff88-dev.github.io/arckhe-site-que-vende/`</th><th>todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado</th></tr> <tr><th>Os 5 padrões</th><th>`https://linnoff88-dev.github.io/arckhe-site-que-vende/`</th><th>a ideia, os números dos testes e o que é medido</th></tr> <tr><th>Exemplos</th><th>`exemplos/ruim/` e `exemplos/bom/`</th><th>o mesmo negócio fictício: um falha nos 5, o outro passa nos 5</th></tr> <tr><th>Testes</th><th>`tests/rodar.sh`</th><th>38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor</th></tr> </table> <h2>O processo, do início ao fim (7 passos)</h2> <p>🧠 = sessão com a pessoa (gasta tokens) · ⚙️ = script (zero token) · 👤 = você</p> <table> <tr><th>#</th><th>Passo</th><th>Comando / o que acontece</th><th>Quem</th></tr> <tr><th>1</th><th>Brief</th><th>responder às perguntas de `referencias/brief.md` (para quem, o que ganha, o que faz agora, três cores, pergunta da amostra)</th><th>👤 + 🧠</th></tr> <tr><th>2</th><th>Página</th><th>a IA gera a página com o &quot;pedido pronto&quot; do brief (ou você já tem o site no ar)</th><th>🧠</th></tr> <tr><th>3</th><th>Medir</th><th>`node skill/arckhe-site-que-vende/scripts/auditar.js &lt;url ou arquivo&gt; --saida auditoria`</th><th>⚙️</th></tr> <tr><th>4</th><th>Consertar</th><th>colar `auditoria/consertar.md` no agente; ele conserta só o que falhou, na ordem 1 → 5</th><th>🧠</th></tr> <tr><th>5</th><th>Amostra</th><th>se o padrão 5 falhou: copiar `amostras/amostra.js` e configurar o quiz ou a calculadora com os números do negócio</th><th>👤 + 🧠</th></tr> <tr><th>6</th><th>Medir de novo</th><th>repetir 3 e 4 até `5 de 5` (no máximo 3 voltas; depois disso, decidir com a pessoa)</th><th>⚙️</th></tr> <tr><th>7</th><th>Revisão humana e publicar</th><th>olhar `desktop-tela1.png` e `celular-tela1.png`, responder às três perguntas do espelho, publicar</th><th>👤</th></tr> </table> <p>Testes do kit: <code>bash tests/rodar.sh</code>.</p> <h2>Instalar a skill no Claude Code</h2> <pre>
 ln -s &quot;$PWD/skill/site-que-vende&quot; ~/.claude/skills/site-que-vende
-</pre>
-<p>Depois é só pedir: "audita meu site com o site-que-vende" ou "por que meu site não converte?".</p>
-<p>Em outro agente (Codex, Cursor), diga: "leia <code>skill/arckhe-site-que-vende/SKILL.md</code> e siga os passos".</p>
-<p>Sem agente nenhum, o auditor e as amostras funcionam sozinhos.</p>
-<h2>Usar uma amostra no seu site</h2>
-<pre>
+</pre> <p>Depois é só pedir: "audita meu site com o site-que-vende" ou "por que meu site não converte?".</p> <p>Em outro agente (Codex, Cursor), diga: "leia <code>skill/arckhe-site-que-vende/SKILL.md</code> e siga os passos".</p> <p>Sem agente nenhum, o auditor e as amostras funcionam sozinhos.</p> <h2>Usar uma amostra no seu site</h2> <pre>
 &lt;amostra-calculadora&gt;
   &lt;script type=&quot;application/json&quot;&gt;
   { &quot;titulo&quot;: &quot;Quanto custa pintar a sua casa?&quot;, &quot;base&quot;: 350,
@@ -138,27 +59,45 @@ ln -s &quot;$PWD/skill/site-que-vende&quot; ~/.claude/skills/site-que-vende
   &lt;/script&gt;
 &lt;/amostra-calculadora&gt;
 &lt;script src=&quot;amostra.js&quot;&gt;&lt;/script&gt;
-</pre>
-<p>A cor do botão vem da sua página: <code>:root { --amostra-destaque: #c2410c; }</code>. Nada é enviado a servidor nenhum.</p>
-<p>Todas as chaves (inclusive <code>multiplica</code>, <code>margem</code>, <code>moeda</code>, <code>idioma</code>): <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/"><code>amostras.md</code></a>.</p>
-<h2>Limites (leia antes de confiar)</h2>
-<ul>
-<li>O auditor mede forma, não verdade: um título específico e falso passa. A revisão humana do passo 7 existe por isso.</li>
-<li>Botão principal preto, branco ou cinza: o padrão 2 vira aviso, porque não dá para contar onde mais a cor aparece.</li>
-<li>Site de marca grande costuma falhar em vários padrões e vender assim mesmo: ele já tem a confiança que o site de</li>
-</ul>
-<p>um negócio pequeno precisa conquistar na primeira tela.</p>
-<ul>
-<li>Passar nos cinco não garante venda. Tira do caminho cinco motivos comuns de um site perder cliente; o resto é oferta, preço e tráfego.</li>
-<li>"Sombra", "peça atravessando a borda" e "uma coisa se move por tela" são escolhas de design deste kit. Um site chapado bem resolvido pode vender; o auditor avisa onde ele difere do padrão.</li>
-<li>As mensagens do auditor estão em português. As páginas auditadas podem estar em português, inglês ou espanhol.</li>
-<li>Os tetos do auditor (15% de cor de destaque, 2 usos fora de clique, 6 sombras, 7 perguntas, 4 coisas se movendo) são escolhas deste kit, não números de estudo.</li>
-<li>Um arquivo local é servido em 127.0.0.1 a partir da raiz do repositório git, só enquanto a medição roda.</li>
-</ul>
-<h2>Licença</h2>
-<p>MIT. As páginas de exemplo usam uma empresa fictícia.</p>
-<p>---</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende">arckhe-site-que-vende</a></div>
-</body>
-</html>
+</pre> <p>A cor do botão vem da sua página: <code>:root { --amostra-destaque: #c2410c; }</code>. Nada é enviado a servidor nenhum.</p> <p>Todas as chaves (inclusive <code>multiplica</code>, <code>margem</code>, <code>moeda</code>, <code>idioma</code>): <a href="https://linnoff88-dev.github.io/arckhe-site-que-vende/"><code>amostras.md</code></a>.</p> <h2>Limites (leia antes de confiar)</h2> <ul> <li>O auditor mede forma, não verdade: um título específico e falso passa. A revisão humana do passo 7 existe por isso.</li> <li>Botão principal preto, branco ou cinza: o padrão 2 vira aviso, porque não dá para contar onde mais a cor aparece.</li> <li>Site de marca grande costuma falhar em vários padrões e vender assim mesmo: ele já tem a confiança que o site de</li> </ul> <p>um negócio pequeno precisa conquistar na primeira tela.</p> <ul> <li>Passar nos cinco não garante venda. Tira do caminho cinco motivos comuns de um site perder cliente; o resto é oferta, preço e tráfego.</li> <li>"Sombra", "peça atravessando a borda" e "uma coisa se move por tela" são escolhas de design deste kit. Um site chapado bem resolvido pode vender; o auditor avisa onde ele difere do padrão.</li> <li>As mensagens do auditor estão em português. As páginas auditadas podem estar em português, inglês ou espanhol.</li> <li>Os tetos do auditor (15% de cor de destaque, 2 usos fora de clique, 6 sombras, 7 perguntas, 4 coisas se movendo) são escolhas deste kit, não números de estudo.</li> <li>Um arquivo local é servido em 127.0.0.1 a partir da raiz do repositório git, só enquanto a medição roda.</li> </ul> <h2>Licença</h2> <p>MIT. As páginas de exemplo usam uma empresa fictícia.</p> <p>---</p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-site-que-vende">arckhe-site-que-vende</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
