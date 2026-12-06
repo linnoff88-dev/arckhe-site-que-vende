@@ -15,7 +15,7 @@ calculadora) e um par de páginas de exemplo, uma ruim e uma boa.
 [Guia completo](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/) ·
 [Exemplo ruim](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 de 5) ·
 [Exemplo bom](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 de 5) ·
-[Amostras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill)
+[Amostras](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/)
 
 ## Os 5 padrões
 
@@ -75,8 +75,8 @@ O que saber antes de rodar:
 | Modelo das amostras | `skill/arckhe-site-que-vende/amostras/exemplo.html` | quiz e calculadora funcionando, para copiar |
 | Skill | `skill/arckhe-site-que-vende/SKILL.md` | os 5 passos para o agente: brief → medir → consertar → medir → revisão humana |
 | Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | as perguntas antes do design e o pedido pronto para colar |
-| Chaves das amostras | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
-| Os 5 padrões | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | a ideia, os números dos testes e o que é medido |
+| Chaves das amostras | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
+| Os 5 padrões | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | a ideia, os números dos testes e o que é medido |
 | Exemplos | `exemplos/ruim/` e `exemplos/bom/` | o mesmo negócio fictício: um falha nos 5, o outro passa nos 5 |
 | Testes | `tests/rodar.sh` | 38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor |
 

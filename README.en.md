@@ -11,7 +11,7 @@ site-que-vende is a kit that measures the five patterns in a browser that distin
 [Complete guide](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/en/) ·
 [Bad example](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/ruim/) (0 of 5) ·
 [Good example](https://linnoff88-dev.github.io/arckhe-site-que-vende/exemplos/bom/) (5 of 5) ·
-[Samples](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill)
+[Samples](https://linnoff88-dev.github.io/arckhe-site-que-vende/skill/)
 
 ## The 5 patterns
 
@@ -73,8 +73,8 @@ What to know before running:
 | Sample template | `skill/arckhe-site-que-vende/amostras/exemplo.html` | working quiz and calculator to copy |
 | Skill | `skill/arckhe-site-que-vende/SKILL.md` | the 5 steps for the agent: brief → measure → fix → measure → human review |
 | Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | questions to answer before design and a ready-to-paste prompt |
-| Sample keys | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | all quiz and calculator JSON keys, color variables, and the result event |
-| The 5 patterns | `https://linnoff88-dev.github.io/arckhe-site-que-vende/` | the idea, test numbers, and what is measured |
+| Sample keys | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | all quiz and calculator JSON keys, color variables, and the result event |
+| The 5 patterns | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | the idea, test numbers, and what is measured |
 | Examples | `exemplos/ruim/` and `exemplos/bom/` | the same fictional business: one fails all 5, the other passes all 5 |
 | Tests | `tests/rodar.sh` | 38 checks: the bad example fails for the right reason, the good one passes, the samples work, and 7 cases that have fooled the auditor before |
 
