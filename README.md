@@ -27,7 +27,7 @@ calculadora) e um par de páginas de exemplo, uma ruim e uma boa.
 | 4 | Movimento com função | Texto pronto no instante, uma coisa se move por tela, dá para desligar | título em 0,4 s, coisas se movendo por tela, "reduzir movimento" |
 | 5 | Amostra grátis | O visitante prova o resultado antes de deixar o contato | existe ferramenta, ela responde na hora, é curta |
 
-Detalhes e números dos testes: [`cinco-padroes.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/).
+Detalhes e números dos testes: [`cinco-padroes.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/).
 
 ## Usar em 2 minutos
 
@@ -75,8 +75,8 @@ O que saber antes de rodar:
 | Modelo das amostras | `skill/arckhe-site-que-vende/amostras/exemplo.html` | quiz e calculadora funcionando, para copiar |
 | Skill | `skill/arckhe-site-que-vende/SKILL.md` | os 5 passos para o agente: brief → medir → consertar → medir → revisão humana |
 | Brief | `skill/arckhe-site-que-vende/referencias/brief.md` | as perguntas antes do design e o pedido pronto para colar |
-| Chaves das amostras | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
-| Os 5 padrões | `https://linnoff88-dev.github.io/arckhe-site-que-vende/ | a ideia, os números dos testes e o que é medido |
+| Chaves das amostras | `https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/ | todas as chaves do JSON do quiz e da calculadora, variáveis de cor e o evento de resultado |
+| Os 5 padrões | `https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/ | a ideia, os números dos testes e o que é medido |
 | Exemplos | `exemplos/ruim/` e `exemplos/bom/` | o mesmo negócio fictício: um falha nos 5, o outro passa nos 5 |
 | Testes | `tests/rodar.sh` | 38 verificações: o ruim falha com o motivo certo, o bom passa, as amostras funcionam e 7 casos que já enganaram o auditor |
 
@@ -124,7 +124,7 @@ Sem agente nenhum, o auditor e as amostras funcionam sozinhos.
 ```
 
 A cor do botão vem da sua página: `:root { --amostra-destaque: #c2410c; }`. Nada é enviado a servidor nenhum.
-Todas as chaves (inclusive `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/).
+Todas as chaves (inclusive `multiplica`, `margem`, `moeda`, `idioma`): [`amostras.md`](https://linnoff88-dev.github.io/arckhe-site-que-vende/guia/).
 
 ## Limites (leia antes de confiar)
 
